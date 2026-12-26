@@ -1,0 +1,69 @@
+{
+ "results": [
+  {
+   "email": "ahmed@example.test",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "owner",
+   "userId": "usr-owner"
+  },
+  {
+   "email": "MAHA@albahri.example.test",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "company",
+   "userId": "usr-company"
+  },
+  {
+   "email": "sarah@authority.example.test",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "officer",
+   "userId": "usr-officer"
+  },
+  {
+   "email": "khalid@authority.example.test",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "manager",
+   "userId": "usr-manager"
+  },
+  {
+   "email": "noor@platform.example.test",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "admin",
+   "userId": "usr-admin"
+  },
+  {
+   "email": "ahmed@example.test",
+   "password": "short",
+   "outcome": "refused",
+   "message": "Email or password is incorrect."
+  },
+  {
+   "email": "nobody@example.test",
+   "password": "demo-password",
+   "outcome": "refused",
+   "message": "Email or password is incorrect."
+  },
+  {
+   "email": "  ahmed@example.test ",
+   "password": "demo-password",
+   "outcome": "signed-in",
+   "role": "owner",
+   "userId": "usr-owner"
+  }
+ ],
+ "maintResults": [
+  {
+   "email": "ahmed@example.test",
+   "blocked": "Back soon."
+  },
+  {
+   "email": "noor@platform.example.test",
+   "blocked": null
+  }
+ ],
+ "inviteBefore": "Pending"
+}

@@ -1,0 +1,4615 @@
+{
+ "steps": {
+  "ownerRenewalHappy": [
+   {
+    "who": "owner",
+    "fn": "submitRenewal",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "note": "Renew before expiry"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "approve",
+      "note": "Documents in order"
+     }
+    ],
+    "at": "2026-12-05T10:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "settleRenewalFee",
+    "args": [
+     "$app",
+     {
+      "option": "invoice"
+     }
+    ],
+    "at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "payInvoice",
+    "args": [
+     "$inv"
+    ],
+    "at": "2026-12-05T12:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "approveRenewal",
+    "args": [
+     "$app"
+    ],
+    "at": "2026-12-05T13:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "issueRenewal",
+    "args": [
+     "$app"
+    ],
+    "at": "2026-12-05T14:00:00Z"
+   }
+  ],
+  "managerRenewalRejected": [
+   {
+    "who": "manager",
+    "fn": "createManagerRenewal",
+    "args": [
+     {
+      "certificateId": "cert-001"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "reject",
+      "note": ""
+     }
+    ],
+    "at": "2026-12-05T10:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "reject",
+      "note": "Certificate expired without inspection"
+     }
+    ],
+    "at": "2026-12-05T10:05:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "rejectRenewal",
+    "args": [
+     "$app",
+     {
+      "category": "Other",
+      "reason": "Officer reason accepted"
+     }
+    ],
+    "at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "approveRenewal",
+    "args": [
+     "$app"
+    ],
+    "at": "2026-12-05T11:05:00Z"
+   }
+  ],
+  "companyRenewalWaived": [
+   {
+    "who": "company",
+    "fn": "submitRenewal",
+    "args": [
+     {
+      "vesselId": "ves-004",
+      "certificateId": "cert-003"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "approve"
+     }
+    ],
+    "at": "2026-12-05T10:00:00Z"
+   },
+   {
+    "who": "company",
+    "fn": "settleRenewalFee",
+    "args": [
+     "$app",
+     {
+      "option": "waive",
+      "reason": "Government vessel"
+     }
+    ],
+    "at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "settleRenewalFee",
+    "args": [
+     "$app",
+     {
+      "option": "waive",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T11:01:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "settleRenewalFee",
+    "args": [
+     "$app",
+     {
+      "option": "waive",
+      "reason": "Government vessel"
+     }
+    ],
+    "at": "2026-12-05T11:02:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "approveRenewal",
+    "args": [
+     "$app"
+    ],
+    "at": "2026-12-05T12:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "issueRenewal",
+    "args": [
+     "$app"
+    ],
+    "at": "2026-12-05T13:00:00Z"
+   }
+  ],
+  "inspectionPath": [
+   {
+    "who": "owner",
+    "fn": "requestInspection",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": ""
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "scheduleInspection",
+    "args": [
+     "$insp",
+     {
+      "scheduledAt": "2026-12-01T09:00:00Z",
+      "inspector": "Inspector A",
+      "location": ""
+     }
+    ],
+    "at": "2026-12-05T09:30:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "scheduleInspection",
+    "args": [
+     "$insp",
+     {
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "location": "Alexandria port"
+     }
+    ],
+    "at": "2026-12-05T09:30:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "cancelInspection",
+    "args": [
+     "$insp",
+     {
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:40:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "cancelInspection",
+    "args": [
+     "$insp",
+     {
+      "reason": "Weather"
+     }
+    ],
+    "at": "2026-12-19T10:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recordInspectionResult",
+    "args": [
+     "$insp",
+     {
+      "result": "conditional",
+      "notes": "Life-raft certificate expired"
+     }
+    ],
+    "at": "2026-12-20T12:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "passCorrection",
+    "args": [
+     "$insp"
+    ],
+    "at": "2026-12-21T09:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "submitCorrection",
+    "args": [
+     "$insp",
+     {
+      "evidence": ""
+     }
+    ],
+    "at": "2026-12-21T09:10:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "submitCorrection",
+    "args": [
+     "$insp",
+     {
+      "evidence": "New life-raft certificate"
+     }
+    ],
+    "at": "2026-12-21T09:15:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "passCorrection",
+    "args": [
+     "$insp"
+    ],
+    "at": "2026-12-21T10:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recordInspectionResult",
+    "args": [
+     "$insp",
+     {
+      "result": "passed"
+     }
+    ],
+    "at": "2026-12-21T11:00:00Z"
+   }
+  ],
+  "refusedInputs": [
+   {
+    "who": "owner",
+    "fn": "submitRenewal",
+    "args": [
+     {
+      "vesselId": "",
+      "certificateId": "cert-001"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "submitRenewal",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "certificateId": "cert-999"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "createManagerRenewal",
+    "args": [
+     {
+      "certificateId": "cert-999"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "createManagerRenewal",
+    "args": [
+     {
+      "certificateId": "cert-001"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "maybe"
+     }
+    ],
+    "at": "2026-12-05T10:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendRenewal",
+    "args": [
+     "$app",
+     {
+      "decision": "approve"
+     }
+    ],
+    "at": "2026-12-05T10:30:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "settleRenewalFee",
+    "args": [
+     "$app",
+     {
+      "option": "other"
+     }
+    ],
+    "at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "requestInspection",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "preferredDate": "",
+      "location": "Port"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "requestInspection",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "preferredDate": "2026-12-20",
+      "location": "   "
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recordInspectionResult",
+    "args": [
+     "$insp",
+     {
+      "result": "unknown"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "scheduleInspection",
+    "args": [
+     "$insp",
+     {
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "  "
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   }
+  ],
+  "inspectionCancellation": [
+   {
+    "who": "owner",
+    "fn": "requestInspection",
+    "args": [
+     {
+      "vesselId": "ves-001",
+      "preferredDate": "2026-12-20",
+      "location": "Port"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "scheduleInspection",
+    "args": [
+     "$insp",
+     {
+      "scheduledAt": "2026-12-08T09:00:00Z",
+      "inspector": "B"
+     }
+    ],
+    "at": "2026-12-05T09:30:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "cancelInspection",
+    "args": [
+     "$insp",
+     {
+      "reason": "Vessel in dock"
+     }
+    ],
+    "at": "2026-12-07T10:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "cancelInspection",
+    "args": [
+     "$insp",
+     {
+      "reason": "Vessel in dock"
+     }
+    ],
+    "at": "2026-12-06T08:00:00Z"
+   }
+  ]
+ },
+ "results": {
+  "ownerRenewalHappy": {
+   "log": [
+    {
+     "who": "owner",
+     "fn": "submitRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents in order",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-002",
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-002",
+       "waiver": null,
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "Documents in order",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       {
+        "label": "Invoice paid. Renewal approved",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T12:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents in order",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-002",
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-002",
+       "waiver": null,
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "Documents in order",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       {
+        "label": "Invoice paid. Renewal approved",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T12:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "settleRenewalFee",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents in order",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-002",
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-002",
+       "waiver": null,
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "Documents in order",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       {
+        "label": "Invoice paid. Renewal approved",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T12:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "owner",
+     "fn": "payInvoice",
+     "ok": true,
+     "result": {
+      "id": "INV-002",
+      "applicationId": "REN-1285",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "amount": 1450,
+      "status": "Paid",
+      "note": "Renewal fee invoiced by manager",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 850
+       },
+       {
+        "label": "Tonnage fee",
+        "amount": 500
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "createdBy": "usr-manager",
+      "paidAt": "2026-12-05T12:00:00.000Z"
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "approveRenewal",
+     "ok": false,
+     "error": "A renewal in state \"Approved\" cannot move to \"Approved\"."
+    },
+    {
+     "who": "manager",
+     "fn": "issueRenewal",
+     "ok": true,
+     "result": {
+      "id": "cert-005",
+      "number": "SAF-2026-11004",
+      "vesselId": "ves-001",
+      "applicationId": "REN-1285",
+      "type": "Renewed Safety Certificate",
+      "status": "Valid",
+      "expiresAt": "2027-12-05",
+      "supersedes": "cert-001"
+     }
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents in order",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-002",
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-002",
+       "waiver": null,
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "Documents in order",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       {
+        "label": "Invoice paid. Renewal approved",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-12-05T12:00:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [
+     {
+      "id": "INV-001",
+      "applicationId": "REN-1285",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "amount": 1450,
+      "status": "Paid",
+      "note": "Renewal fee (paid at submission)",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 850
+       },
+       {
+        "label": "Tonnage fee",
+        "amount": 500
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "createdBy": "usr-owner"
+     },
+     {
+      "id": "INV-002",
+      "applicationId": "REN-1285",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "amount": 1450,
+      "status": "Paid",
+      "note": "Renewal fee invoiced by manager",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 850
+       },
+       {
+        "label": "Tonnage fee",
+        "amount": 500
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "createdBy": "usr-manager",
+      "paidAt": "2026-12-05T12:00:00.000Z"
+     }
+    ],
+    "payments": [
+     {
+      "id": "PAY-001",
+      "invoiceId": "INV-002",
+      "amount": 1450,
+      "method": "Simulated",
+      "status": "Test outcome recorded",
+      "at": "2026-12-05T12:00:00.000Z"
+     }
+    ],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     },
+     {
+      "id": "cert-005",
+      "number": "SAF-2026-11004",
+      "vesselId": "ves-001",
+      "applicationId": "REN-1285",
+      "type": "Renewed Safety Certificate",
+      "status": "Valid",
+      "expiresAt": "2027-12-05",
+      "supersedes": "cert-001"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Renewal assigned",
+      "body": "REN-1285 requires recommendation.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-1285 is ready for a decision.",
+      "read": false
+     },
+     {
+      "id": "not-005",
+      "role": "owner",
+      "title": "Renewal invoice ready",
+      "body": "INV-002 is payable by the vessel's account.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-owner",
+      "action": "SUBMIT_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "Renew before expiry",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "Documents in order",
+      "at": "2026-12-05T10:00:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-manager",
+      "action": "CREATE_RENEWAL_INVOICE",
+      "entity": "INV-002",
+      "reason": "",
+      "at": "2026-12-05T11:00:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-owner",
+      "action": "PAY_INVOICE",
+      "entity": "INV-002",
+      "reason": "",
+      "at": "2026-12-05T12:00:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-manager",
+      "action": "ISSUE_CERTIFICATE",
+      "entity": "SAF-2026-11004",
+      "reason": "REN-1285",
+      "at": "2026-12-05T14:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "managerRenewalRejected": {
+   "log": [
+    {
+     "who": "manager",
+     "fn": "createManagerRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "note": "Certificate expired without inspection",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:05:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Rejected",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "reject",
+        "note": "Certificate expired without inspection",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:05:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:05:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": false,
+     "error": "A written reason is required to recommend rejection."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "note": "Certificate expired without inspection",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:05:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Rejected",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "reject",
+        "note": "Certificate expired without inspection",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:05:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:05:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "rejectRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "note": "Certificate expired without inspection",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:05:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Rejected",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "reject",
+        "note": "Certificate expired without inspection",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:05:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:05:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "approveRenewal",
+     "ok": false,
+     "error": "Approval blocked: An officer must recommend approval first."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "note": "Certificate expired without inspection",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:05:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Rejected",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "reject",
+        "note": "Certificate expired without inspection",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:05:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:05:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Renewal needs recommendation",
+      "body": "REN-1285 was initiated by a manager.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-1285 is ready for a decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-manager",
+      "action": "INITIATE_ADMIN_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "Certificate COR-2022-45821",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_RENEWAL_REJECTION",
+      "entity": "REN-1285",
+      "reason": "Certificate expired without inspection",
+      "at": "2026-12-05T10:05:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-manager",
+      "action": "REJECT_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "Other: Officer reason accepted",
+      "at": "2026-12-05T11:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "companyRenewalWaived": {
+   "log": [
+    {
+     "who": "company",
+     "fn": "submitRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-004",
+      "certificateId": "cert-003",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": "approve",
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-001",
+      "waiver": {
+       "approved": true,
+       "reason": "Government vessel",
+       "managerId": "usr-manager",
+       "at": "2026-12-05T11:02:00.000Z"
+      },
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 2500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 3450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-001",
+       "waiver": {
+        "approved": true,
+        "reason": "Government vessel",
+        "managerId": "usr-manager",
+        "at": "2026-12-05T11:02:00.000Z"
+       },
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-004",
+      "certificateId": "cert-003",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": "approve",
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-001",
+      "waiver": {
+       "approved": true,
+       "reason": "Government vessel",
+       "managerId": "usr-manager",
+       "at": "2026-12-05T11:02:00.000Z"
+      },
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 2500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 3450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-001",
+       "waiver": {
+        "approved": true,
+        "reason": "Government vessel",
+        "managerId": "usr-manager",
+        "at": "2026-12-05T11:02:00.000Z"
+       },
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "company",
+     "fn": "settleRenewalFee",
+     "ok": false,
+     "error": "Company Owner cannot perform this action."
+    },
+    {
+     "who": "manager",
+     "fn": "settleRenewalFee",
+     "ok": false,
+     "error": "A written reason is required to waive the fee."
+    },
+    {
+     "who": "manager",
+     "fn": "settleRenewalFee",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-004",
+      "certificateId": "cert-003",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": "approve",
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-001",
+      "waiver": {
+       "approved": true,
+       "reason": "Government vessel",
+       "managerId": "usr-manager",
+       "at": "2026-12-05T11:02:00.000Z"
+      },
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 2500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 3450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-001",
+       "waiver": {
+        "approved": true,
+        "reason": "Government vessel",
+        "managerId": "usr-manager",
+        "at": "2026-12-05T11:02:00.000Z"
+       },
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "approveRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-004",
+      "certificateId": "cert-003",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": "approve",
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-001",
+      "waiver": {
+       "approved": true,
+       "reason": "Government vessel",
+       "managerId": "usr-manager",
+       "at": "2026-12-05T11:02:00.000Z"
+      },
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 2500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 3450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-001",
+       "waiver": {
+        "approved": true,
+        "reason": "Government vessel",
+        "managerId": "usr-manager",
+        "at": "2026-12-05T11:02:00.000Z"
+       },
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "issueRenewal",
+     "ok": true,
+     "result": {
+      "id": "cert-005",
+      "number": "SAF-2026-11004",
+      "vesselId": "ves-004",
+      "applicationId": "REN-1285",
+      "type": "Renewed Safety Certificate",
+      "status": "Valid",
+      "expiresAt": "2027-12-05",
+      "supersedes": "cert-003"
+     }
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-004",
+      "certificateId": "cert-003",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "status": "Certificate Issued",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:00:00.000Z"
+      },
+      "managerDecision": "approve",
+      "requiredDocumentsVerified": false,
+      "invoiceId": "INV-001",
+      "waiver": {
+       "approved": true,
+       "reason": "Government vessel",
+       "managerId": "usr-manager",
+       "at": "2026-12-05T11:02:00.000Z"
+      },
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 2500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 3450
+      },
+      "renewal": {
+       "state": "Issued",
+       "invoiceId": "INV-001",
+       "waiver": {
+        "approved": true,
+        "reason": "Government vessel",
+        "managerId": "usr-manager",
+        "at": "2026-12-05T11:02:00.000Z"
+       },
+       "financeSettled": true,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:00:00.000Z"
+       },
+       "origin": "owner"
+      },
+      "timeline": [
+       {
+        "label": "Renewal submitted and fee paid",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:00:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [
+     {
+      "id": "INV-001",
+      "applicationId": "REN-1285",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "amount": 3450,
+      "status": "Paid",
+      "note": "Renewal fee (paid at submission)",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 850
+       },
+       {
+        "label": "Tonnage fee",
+        "amount": 2500
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "createdBy": "usr-company"
+     }
+    ],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     },
+     {
+      "id": "cert-005",
+      "number": "SAF-2026-11004",
+      "vesselId": "ves-004",
+      "applicationId": "REN-1285",
+      "type": "Renewed Safety Certificate",
+      "status": "Valid",
+      "expiresAt": "2027-12-05",
+      "supersedes": "cert-003"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Renewal assigned",
+      "body": "REN-1285 requires recommendation.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-1285 is ready for a decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-company",
+      "action": "SUBMIT_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "",
+      "at": "2026-12-05T10:00:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-manager",
+      "action": "AUTHORIZE_FEE_WAIVER",
+      "entity": "REN-1285",
+      "reason": "Government vessel",
+      "at": "2026-12-05T11:02:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-manager",
+      "action": "APPROVE_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "",
+      "at": "2026-12-05T12:00:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-manager",
+      "action": "ISSUE_CERTIFICATE",
+      "entity": "SAF-2026-11004",
+      "reason": "REN-1285",
+      "at": "2026-12-05T13:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "inspectionPath": {
+   "log": [
+    {
+     "who": "owner",
+     "fn": "requestInspection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "scheduleInspection",
+     "ok": false,
+     "error": "The inspection date must be in the future."
+    },
+    {
+     "who": "officer",
+     "fn": "scheduleInspection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    },
+    {
+     "who": "owner",
+     "fn": "cancelInspection",
+     "ok": false,
+     "error": "A reason is required to cancel an inspection."
+    },
+    {
+     "who": "officer",
+     "fn": "cancelInspection",
+     "ok": false,
+     "error": "Inspections can be cancelled only up to 24 hours before the slot."
+    },
+    {
+     "who": "officer",
+     "fn": "recordInspectionResult",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "passCorrection",
+     "ok": false,
+     "error": "A inspection in state \"Conditional\" cannot move to \"Passed\"."
+    },
+    {
+     "who": "owner",
+     "fn": "submitCorrection",
+     "ok": false,
+     "error": "Attach or name the corrective-action evidence."
+    },
+    {
+     "who": "owner",
+     "fn": "submitCorrection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "passCorrection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recordInspectionResult",
+     "ok": false,
+     "error": "A inspection in state \"Passed\" cannot move to \"Passed\"."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     },
+     {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Passed",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Alexandria port",
+      "notes": "Life-raft certificate expired",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-20T09:00:00Z",
+      "inspector": "Inspector A",
+      "outcome": "Passed",
+      "result": "conditional",
+      "correctionEvidence": "New life-raft certificate"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Inspection requested",
+      "body": "ins-003 needs a date and an inspector.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "owner",
+      "title": "Inspection scheduled",
+      "body": "ins-003 is scheduled. Accept or propose one new date.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-owner",
+      "action": "REQUEST_INSPECTION",
+      "entity": "ins-003",
+      "reason": "",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "SCHEDULE_INSPECTION",
+      "entity": "ins-003",
+      "reason": "Inspector A",
+      "at": "2026-12-05T09:30:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-officer",
+      "action": "RECORD_INSPECTION_RESULT",
+      "entity": "ins-003",
+      "reason": "Conditional",
+      "at": "2026-12-20T12:00:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-owner",
+      "action": "SUBMIT_CORRECTION",
+      "entity": "ins-003",
+      "reason": "New life-raft certificate",
+      "at": "2026-12-21T09:15:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-officer",
+      "action": "PASS_CORRECTED_INSPECTION",
+      "entity": "ins-003",
+      "reason": "",
+      "at": "2026-12-21T10:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "refusedInputs": {
+   "log": [
+    {
+     "who": "owner",
+     "fn": "submitRenewal",
+     "ok": false,
+     "error": "Choose a vessel."
+    },
+    {
+     "who": "owner",
+     "fn": "submitRenewal",
+     "ok": false,
+     "error": "Choose the certificate to renew."
+    },
+    {
+     "who": "manager",
+     "fn": "createManagerRenewal",
+     "ok": false,
+     "error": "Choose an existing certificate."
+    },
+    {
+     "who": "manager",
+     "fn": "createManagerRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:30:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Recommended",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:30:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:30:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": false,
+     "error": "Choose approve or reject."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendRenewal",
+     "ok": true,
+     "result": {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:30:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Recommended",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:30:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:30:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "settleRenewalFee",
+     "ok": false,
+     "error": "Choose invoice or waiver."
+    },
+    {
+     "who": "officer",
+     "fn": "requestInspection",
+     "ok": false,
+     "error": "Reviewing Officer cannot perform this action."
+    },
+    {
+     "who": "owner",
+     "fn": "requestInspection",
+     "ok": false,
+     "error": "Give the inspection location."
+    },
+    {
+     "who": "officer",
+     "fn": "recordInspectionResult",
+     "ok": false,
+     "error": "Inspection not found."
+    },
+    {
+     "who": "officer",
+     "fn": "scheduleInspection",
+     "ok": false,
+     "error": "Inspection not found."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-1285",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-001",
+      "certificateId": "cert-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T10:30:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 850
+        },
+        {
+         "label": "Tonnage fee",
+         "amount": 500
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 1450
+      },
+      "renewal": {
+       "state": "Recommended",
+       "invoiceId": null,
+       "waiver": null,
+       "financeSettled": false,
+       "recommendation": {
+        "decision": "approve",
+        "note": "",
+        "officerId": "usr-officer",
+        "at": "2026-12-05T10:30:00.000Z"
+       },
+       "origin": "manager"
+      },
+      "timeline": [
+       {
+        "label": "Renewal initiated by Manager",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Officer recommended renewal",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T10:30:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Renewal needs recommendation",
+      "body": "REN-1285 was initiated by a manager.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-1285 is ready for a decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-manager",
+      "action": "INITIATE_ADMIN_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "Certificate COR-2022-45821",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_RENEWAL",
+      "entity": "REN-1285",
+      "reason": "",
+      "at": "2026-12-05T10:30:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "inspectionCancellation": {
+   "log": [
+    {
+     "who": "owner",
+     "fn": "requestInspection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Cancelled",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Port",
+      "notes": "",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-08T09:00:00Z",
+      "inspector": "B",
+      "outcome": "Cancelled",
+      "result": null
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "scheduleInspection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Cancelled",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Port",
+      "notes": "",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-08T09:00:00Z",
+      "inspector": "B",
+      "outcome": "Cancelled",
+      "result": null
+     }
+    },
+    {
+     "who": "owner",
+     "fn": "cancelInspection",
+     "ok": false,
+     "error": "Inspections can be cancelled only up to 24 hours before the slot."
+    },
+    {
+     "who": "owner",
+     "fn": "cancelInspection",
+     "ok": true,
+     "result": {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Cancelled",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Port",
+      "notes": "",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-08T09:00:00Z",
+      "inspector": "B",
+      "outcome": "Cancelled",
+      "result": null
+     }
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     },
+     {
+      "id": "ins-003",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "status": "Cancelled",
+      "inspectionType": "Safety inspection",
+      "preferredDate": "2026-12-20",
+      "location": "Port",
+      "notes": "",
+      "requestedBy": "usr-owner",
+      "scheduledAt": "2026-12-08T09:00:00Z",
+      "inspector": "B",
+      "outcome": "Cancelled",
+      "result": null
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "officer",
+      "title": "Inspection requested",
+      "body": "ins-003 needs a date and an inspector.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "owner",
+      "title": "Inspection scheduled",
+      "body": "ins-003 is scheduled. Accept or propose one new date.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-owner",
+      "action": "REQUEST_INSPECTION",
+      "entity": "ins-003",
+      "reason": "",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "SCHEDULE_INSPECTION",
+      "entity": "ins-003",
+      "reason": "B",
+      "at": "2026-12-05T09:30:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-owner",
+      "action": "CANCEL_INSPECTION",
+      "entity": "ins-003",
+      "reason": "Vessel in dock",
+      "at": "2026-12-06T08:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  }
+ }
+}

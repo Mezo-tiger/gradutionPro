@@ -1,0 +1,2692 @@
+{
+ "feeSchedule": {
+  "version": 1,
+  "status": "PLACEHOLDER — not an approved tariff",
+  "effectiveFrom": "2026-12-01",
+  "governmentCharge": 100,
+  "inspectionFee": 500,
+  "vatRate": 0.14,
+  "tonnageTiers": [
+   {
+    "minGT": 0,
+    "fee": 0
+   },
+   {
+    "minGT": 500,
+    "fee": 500
+   },
+   {
+    "minGT": 3000,
+    "fee": 1200
+   },
+   {
+    "minGT": 10000,
+    "fee": 2500
+   }
+  ]
+ },
+ "tonnage": [
+  {
+   "gt": 0,
+   "fee": 0
+  },
+  {
+   "gt": 400,
+   "fee": 0
+  },
+  {
+   "gt": 499,
+   "fee": 0
+  },
+  {
+   "gt": 500,
+   "fee": 500
+  },
+  {
+   "gt": 2999,
+   "fee": 500
+  },
+  {
+   "gt": 3000,
+   "fee": 1200
+  },
+  {
+   "gt": 9999,
+   "fee": 1200
+  },
+  {
+   "gt": 10000,
+   "fee": 2500
+  },
+  {
+   "gt": 25000,
+   "fee": 2500
+  }
+ ],
+ "snapshots": [
+  {
+   "service": "svc-register",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2100
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2100
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2100
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2100
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2600
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2600
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 1200
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 3300
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 1200
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 3300
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 2500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 4600
+   }
+  },
+  {
+   "service": "svc-register",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1500
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 2500
+     },
+     {
+      "label": "Inspection fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 4600
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-name",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 300
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-claim",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-amend",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 400
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 500
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-transfer",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1300
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 950
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 950
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 950
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 950
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1450
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1450
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2150
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 1200
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 2150
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 2500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 3450
+   }
+  },
+  {
+   "service": "svc-renew",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 850
+     },
+     {
+      "label": "Tonnage fee",
+      "amount": 2500
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 3450
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-certificate",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 600
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 700
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-replace-certificate",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 300
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 400
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 350
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 450
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-inspection-followup",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 250
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 350
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-permit",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 950
+     },
+     {
+      "label": "Government charges",
+      "amount": 100
+     }
+    ],
+    "total": 1050
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": null,
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 0
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 400
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 499
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 500
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 2999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 3000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 9999
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 10000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  },
+  {
+   "service": "svc-compliance",
+   "vessel": {
+    "grossTonnage": 25000
+   },
+   "result": {
+    "version": 1,
+    "currency": "EGP",
+    "status": "PLACEHOLDER — not an approved tariff",
+    "items": [
+     {
+      "label": "Base fee",
+      "amount": 0
+     }
+    ],
+    "total": 0
+   }
+  }
+ ]
+}

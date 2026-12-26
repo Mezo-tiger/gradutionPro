@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a container ship at a port terminal with cranes">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061b2d"/>
+      <stop offset="0.55" stop-color="#103d61"/>
+      <stop offset="1" stop-color="#0785a5"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08698a"/>
+      <stop offset="1" stop-color="#061b2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <!-- distant terminal lights -->
+  <g fill="#9fd9ee" opacity="0.5">
+    <circle cx="180" cy="520" r="2"/><circle cx="260" cy="505" r="2"/><circle cx="340" cy="530" r="2"/>
+    <circle cx="1280" cy="500" r="2"/><circle cx="1360" cy="520" r="2"/><circle cx="1440" cy="495" r="2"/>
+  </g>
+  <!-- port cranes -->
+  <g fill="#0a2945" stroke="#0a2945">
+    <rect x="1080" y="250" width="14" height="440"/>
+    <rect x="1420" y="200" width="14" height="490"/>
+    <rect x="1040" y="250" width="200" height="12"/>
+    <rect x="1380" y="200" width="200" height="12"/>
+    <line x1="1087" y1="262" x2="1140" y2="690" stroke-width="3"/>
+    <line x1="1427" y1="212" x2="1480" y2="690" stroke-width="3"/>
+    <rect x="1190" y="258" width="180" height="8"/>
+    <rect x="1500" y="208" width="100" height="8"/>
+    <rect x="1040" y="232" width="32" height="20"/>
+    <rect x="1380" y="182" width="32" height="20"/>
+  </g>
+  <!-- container stacks on the quay -->
+  <g transform="translate(420 0)">
+    <rect x="160" y="560" width="70" height="36" fill="#1976a8"/><rect x="236" y="560" width="70" height="36" fill="#08776f"/><rect x="312" y="560" width="70" height="36" fill="#1976a8"/>
+    <rect x="160" y="524" width="70" height="36" fill="#08776f"/><rect x="236" y="524" width="70" height="36" fill="#dff4f0"/>
+    <rect x="450" y="540" width="70" height="56" fill="#dff4f0"/><rect x="526" y="540" width="70" height="56" fill="#1976a8"/>
+    <rect x="602" y="540" width="70" height="56" fill="#08776f"/><rect x="450" y="484" width="70" height="56" fill="#1976a8"/>
+  </g>
+  <!-- quay -->
+  <rect x="0" y="596" width="1600" height="50" fill="#0a2945"/>
+  <rect x="0" y="646" width="1600" height="8" fill="#08698a" opacity="0.8"/>
+  <!-- container ship -->
+  <g transform="translate(930 430)">
+    <path d="M0 150 L620 150 L580 220 L40 220 Z" fill="#061b2d"/>
+    <path d="M0 150 L620 150 L612 166 L8 166 Z" fill="#dff4f0" opacity="0.9"/>
+    <rect x="60" y="88" width="34" height="62" fill="#e7f4f8"/>
+    <rect x="104" y="88" width="34" height="62" fill="#e7f4f8"/>
+    <rect x="148" y="88" width="34" height="62" fill="#e7f4f8"/>
+    <rect x="200" y="100" width="150" height="50" fill="#0a2945"/>
+    <rect x="180" y="26" width="200" height="64" fill="#e7f4f8"/>
+    <rect x="196" y="40" width="28" height="22" fill="#103d61"/><rect x="236" y="40" width="28" height="22" fill="#103d61"/><rect x="276" y="40" width="28" height="22" fill="#103d61"/><rect x="316" y="40" width="28" height="22" fill="#103d61"/>
+    <rect x="18" y="110" width="56" height="40" fill="#1976a8"/><rect x="78" y="110" width="56" height="40" fill="#08776f"/>
+    <g>
+      <rect x="250" y="-8" width="58" height="34" fill="#1976a8"/><rect x="314" y="-8" width="58" height="34" fill="#08776f"/><rect x="378" y="-8" width="58" height="34" fill="#dff4f0"/><rect x="442" y="-8" width="58" height="34" fill="#1976a8"/>
+    </g>
+    <rect x="0" y="54" width="620" height="2" fill="#0a2945"/>
+  </g>
+  <!-- sea -->
+  <rect x="0" y="650" width="1600" height="250" fill="url(#sea)"/>
+  <g class="waves" fill="none" stroke="#9fd9ee" stroke-width="2" opacity="0.35">
+    <path d="M0 690 Q 60 676 120 690 T 240 690 T 360 690 T 480 690 T 600 690 T 720 690 T 840 690 T 960 690 T 1080 690 T 1200 690 T 1320 690 T 1440 690 T 1560 690 T 1680 690"/>
+    <path d="M0 740 Q 60 726 120 740 T 240 740 T 360 740 T 480 740 T 600 740 T 720 740 T 840 740 T 960 740 T 1080 740 T 1200 740 T 1320 740 T 1440 740 T 1560 740 T 1680 740"/>
+    <path d="M0 800 Q 60 786 120 800 T 240 800 T 360 800 T 480 800 T 600 800 T 720 800 T 840 800 T 960 800 T 1080 800 T 1200 800 T 1320 800 T 1440 800 T 1560 800 T 1680 800" opacity="0.2"/>
+  </g>
+  <!-- reflection of the ship -->
+  <rect x="930" y="650" width="620" height="22" fill="#061b2d" opacity="0.35"/>
+</svg>

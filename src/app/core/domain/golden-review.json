@@ -1,0 +1,2425 @@
+{
+ "setups": [
+  "reviewFlow",
+  "reviewApprove"
+ ],
+ "steps": {
+  "reviewApprove": [
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "approve"
+     }
+    ],
+    "at": "2026-12-05T08:59:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "approve",
+      "note": "All checks done"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "approve",
+      "note": ""
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "returnToOfficer",
+    "args": [
+     "APP-2026-1284",
+     {
+      "reason": "Recheck the inspection"
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   }
+  ],
+  "reviewFlow": [
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-005",
+     {
+      "decision": "reject",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-005",
+     {
+      "decision": "reject",
+      "reason": "Blurred scan"
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-005",
+     {
+      "decision": "approve"
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "replace",
+      "reason": "Expired",
+      "deadline": "2026-11-01"
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "replace",
+      "reason": "Expired",
+      "deadline": "2026-12-20"
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "maybe"
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "approve"
+     }
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "approve",
+      "note": ""
+     }
+    ],
+    "at": "2026-12-05T09:08:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "approve",
+      "note": ""
+     }
+    ],
+    "at": "2026-12-05T09:09:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "returnToOfficer",
+    "args": [
+     "APP-2026-1284",
+     {
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:10:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "returnToOfficer",
+    "args": [
+     "APP-2026-1284",
+     {
+      "reason": "Need more evidence"
+     }
+    ],
+    "at": "2026-12-05T09:11:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "reject",
+      "category": "Nope",
+      "note": "x"
+     }
+    ],
+    "at": "2026-12-05T09:12:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "reject",
+      "category": "Eligibility",
+      "note": ""
+     }
+    ],
+    "at": "2026-12-05T09:13:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "recommendApplication",
+    "args": [
+     "APP-2026-1284",
+     {
+      "decision": "reject",
+      "category": "Eligibility",
+      "note": "Wrong flag"
+     }
+    ],
+    "at": "2026-12-05T09:14:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "managerReject",
+    "args": [
+     "APP-2026-1284",
+     {
+      "category": "Other",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:15:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "managerReject",
+    "args": [
+     "APP-2026-1284",
+     {
+      "category": "Other",
+      "reason": "Final rejection"
+     }
+    ],
+    "at": "2026-12-05T09:16:00Z"
+   },
+   {
+    "who": "manager",
+    "fn": "returnToOfficer",
+    "args": [
+     "APP-2026-1284",
+     {
+      "reason": "Too late"
+     }
+    ],
+    "at": "2026-12-05T09:17:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "addInternalNote",
+    "args": [
+     "APP-2026-1284",
+     "Checked the scan"
+    ],
+    "at": "2026-12-05T09:18:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "addInternalNote",
+    "args": [
+     "APP-2026-1284",
+     "x"
+    ],
+    "at": "2026-12-05T09:19:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "addInternalNote",
+    "args": [
+     "APP-2026-1284",
+     "   "
+    ],
+    "at": "2026-12-05T09:20:00Z"
+   }
+  ],
+  "uploadRefusals": [
+   {
+    "who": "officer",
+    "fn": "reviewDocument",
+    "args": [
+     "doc-001",
+     {
+      "decision": "replace",
+      "reason": "Expired",
+      "deadline": "2026-12-20"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "company",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "scan.docx",
+       "size": 1000,
+       "type": "x"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "empty.pdf",
+       "size": 0,
+       "type": "application/pdf"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "big.pdf",
+       "size": 11534336,
+       "type": "application/pdf"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": null
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "late.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    ],
+    "at": "2026-12-21T09:00:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "ok.png",
+       "size": 2000,
+       "type": "image/png"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "who": "owner",
+    "fn": "uploadReplacement",
+    "args": [
+     "doc-001",
+     {
+      "file": {
+       "name": "again.png",
+       "size": 2000,
+       "type": "image/png"
+      }
+     }
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   }
+  ]
+ },
+ "results": {
+  "reviewApprove": {
+   "log": [
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T08:59:00.000Z"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": true,
+     "result": {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Under Review",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Returned to officer: Recheck the inspection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:02:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": false,
+     "error": "An application in \"Recommended\" cannot be recommended now."
+    },
+    {
+     "who": "manager",
+     "fn": "returnToOfficer",
+     "ok": true,
+     "result": {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Under Review",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Returned to officer: Recheck the inspection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:02:00.000Z"
+       }
+      ]
+     }
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Under Review",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:00:00.000Z"
+       },
+       {
+        "label": "Returned to officer: Recheck the inspection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:02:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T08:59:00.000Z"
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Passed",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "manager",
+      "title": "Application ready for decision",
+      "body": "APP-2026-1284: officer recommends approval.",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "officer",
+      "title": "Application returned for review",
+      "body": "APP-2026-1284: Recheck the inspection",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_APPROVE",
+      "entity": "doc-001",
+      "reason": "",
+      "at": "2026-12-05T08:59:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "APP-2026-1284",
+      "reason": "All checks done",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-manager",
+      "action": "RETURN_TO_OFFICER",
+      "entity": "APP-2026-1284",
+      "reason": "Recheck the inspection",
+      "at": "2026-12-05T09:02:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "reviewFlow": {
+   "log": [
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": false,
+     "error": "A reason is required to reject a document."
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true,
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:02:00.000Z"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true,
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:02:00.000Z"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": false,
+     "error": "The replacement deadline must be in the future."
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:07:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": false,
+     "error": "Choose approve, reject or request replacement."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:07:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:07:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": false,
+     "error": "Cannot recommend approval yet: Corrective actions from the inspection are still outstanding."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": false,
+     "error": "Cannot recommend approval yet: Corrective actions from the inspection are still outstanding."
+    },
+    {
+     "who": "manager",
+     "fn": "returnToOfficer",
+     "ok": false,
+     "error": "Give the reason for returning the application."
+    },
+    {
+     "who": "manager",
+     "fn": "returnToOfficer",
+     "ok": false,
+     "error": "A Under Review application cannot move to Under Review."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": false,
+     "error": "Choose a rejection category."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": false,
+     "error": "A written explanation is required to recommend rejection."
+    },
+    {
+     "who": "officer",
+     "fn": "recommendApplication",
+     "ok": true,
+     "result": {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "category": "Eligibility",
+       "note": "Wrong flag",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T09:14:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection (Eligibility)",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:14:00.000Z"
+       },
+       {
+        "label": "Application rejected (Other): Final rejection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:16:00.000Z"
+       }
+      ],
+      "internalNotes": [
+       {
+        "actorId": "usr-officer",
+        "actorName": "Sarah Al-Amri",
+        "text": "Checked the scan",
+        "at": "2026-12-05T09:18:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "managerReject",
+     "ok": false,
+     "error": "A written explanation is required."
+    },
+    {
+     "who": "manager",
+     "fn": "managerReject",
+     "ok": true,
+     "result": {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "category": "Eligibility",
+       "note": "Wrong flag",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T09:14:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection (Eligibility)",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:14:00.000Z"
+       },
+       {
+        "label": "Application rejected (Other): Final rejection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:16:00.000Z"
+       }
+      ],
+      "internalNotes": [
+       {
+        "actorId": "usr-officer",
+        "actorName": "Sarah Al-Amri",
+        "text": "Checked the scan",
+        "at": "2026-12-05T09:18:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "manager",
+     "fn": "returnToOfficer",
+     "ok": false,
+     "error": "A Rejected application cannot move to Under Review."
+    },
+    {
+     "who": "officer",
+     "fn": "addInternalNote",
+     "ok": true,
+     "result": {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "category": "Eligibility",
+       "note": "Wrong flag",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T09:14:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection (Eligibility)",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:14:00.000Z"
+       },
+       {
+        "label": "Application rejected (Other): Final rejection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:16:00.000Z"
+       }
+      ],
+      "internalNotes": [
+       {
+        "actorId": "usr-officer",
+        "actorName": "Sarah Al-Amri",
+        "text": "Checked the scan",
+        "at": "2026-12-05T09:18:00.000Z"
+       }
+      ]
+     }
+    },
+    {
+     "who": "owner",
+     "fn": "addInternalNote",
+     "ok": false,
+     "error": "Only staff can write internal notes."
+    },
+    {
+     "who": "officer",
+     "fn": "addInternalNote",
+     "ok": false,
+     "error": "Write the note before saving."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Rejected",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "reject",
+       "category": "Eligibility",
+       "note": "Wrong flag",
+       "officerId": "usr-officer",
+       "at": "2026-12-05T09:14:00.000Z"
+      },
+      "managerDecision": "reject",
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       },
+       {
+        "label": "Officer recommended rejection (Eligibility)",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-12-05T09:14:00.000Z"
+       },
+       {
+        "label": "Application rejected (Other): Final rejection",
+        "actor": "Khalid Al-Busaidi",
+        "at": "2026-12-05T09:16:00.000Z"
+       }
+      ],
+      "internalNotes": [
+       {
+        "actorId": "usr-officer",
+        "actorName": "Sarah Al-Amri",
+        "text": "Checked the scan",
+        "at": "2026-12-05T09:18:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Verified",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:07:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "new.pdf",
+       "size": 1000,
+       "type": "application/pdf"
+      }
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true,
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:02:00.000Z"
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "owner",
+      "title": "Document replacement requested",
+      "body": "Tonnage Certificate for APP-2026-1284: Expired",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "officer",
+      "title": "Replacement uploaded",
+      "body": "Tonnage Certificate for APP-2026-1284 needs review.",
+      "read": false
+     },
+     {
+      "id": "not-005",
+      "role": "manager",
+      "title": "Application ready for decision",
+      "body": "APP-2026-1284: officer recommends rejection.",
+      "read": false
+     },
+     {
+      "id": "not-006",
+      "role": "owner",
+      "title": "Application rejected",
+      "body": "APP-2026-1284: Other. You may apply again; the new request will be linked to this one.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_REJECT",
+      "entity": "doc-005",
+      "reason": "Blurred scan",
+      "at": "2026-12-05T09:01:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_APPROVE",
+      "entity": "doc-005",
+      "reason": "",
+      "at": "2026-12-05T09:02:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_REPLACE",
+      "entity": "doc-001",
+      "reason": "Expired",
+      "at": "2026-12-05T09:04:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-owner",
+      "action": "UPLOAD_REPLACEMENT",
+      "entity": "doc-001",
+      "reason": "version 2: new.pdf",
+      "at": "2026-12-05T09:06:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_APPROVE",
+      "entity": "doc-001",
+      "reason": "",
+      "at": "2026-12-05T09:07:00.000Z"
+     },
+     {
+      "id": "aud-007",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_REJECTION",
+      "entity": "APP-2026-1284",
+      "reason": "Wrong flag",
+      "at": "2026-12-05T09:14:00.000Z"
+     },
+     {
+      "id": "aud-008",
+      "actorId": "usr-manager",
+      "action": "FINAL_REJECTION",
+      "entity": "APP-2026-1284",
+      "reason": "Other: Final rejection",
+      "at": "2026-12-05T09:16:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "uploadRefusals": {
+   "log": [
+    {
+     "who": "officer",
+     "fn": "reviewDocument",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Uploaded",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:00:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "ok.png",
+       "size": 2000,
+       "type": "image/png"
+      }
+     }
+    },
+    {
+     "who": "company",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "Only the responsible owner, company or a linked agent can upload this document."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "Unsupported format. Use PDF, JPG or PNG."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "The file is empty."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "The file is larger than 10 MB."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "Choose a file to upload."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "The replacement deadline (2026-12-20) has passed. Contact the officer."
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": true,
+     "result": {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Uploaded",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:00:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "ok.png",
+       "size": 2000,
+       "type": "image/png"
+      }
+     }
+    },
+    {
+     "who": "owner",
+     "fn": "uploadReplacement",
+     "ok": false,
+     "error": "This document has not been asked for again."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Uploaded",
+      "required": true,
+      "replacement": {
+       "reason": "Expired",
+       "deadline": "2026-12-20",
+       "fulfilledAt": "2026-12-05T09:06:00.000Z"
+      },
+      "reviewedBy": "usr-officer",
+      "reviewedAt": "2026-12-05T09:00:00.000Z",
+      "history": [
+       {
+        "version": 1,
+        "file": null,
+        "status": "Needs replacement",
+        "replacedBy": "usr-owner",
+        "at": "2026-12-05T09:06:00.000Z"
+       }
+      ],
+      "version": 2,
+      "file": {
+       "name": "ok.png",
+       "size": 2000,
+       "type": "image/png"
+      }
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "owner",
+      "title": "Document replacement requested",
+      "body": "Tonnage Certificate for APP-2026-1284: Expired",
+      "read": false
+     },
+     {
+      "id": "not-004",
+      "role": "officer",
+      "title": "Replacement uploaded",
+      "body": "Tonnage Certificate for APP-2026-1284 needs review.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-officer",
+      "action": "DOCUMENT_REPLACE",
+      "entity": "doc-001",
+      "reason": "Expired",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-owner",
+      "action": "UPLOAD_REPLACEMENT",
+      "entity": "doc-001",
+      "reason": "version 2: ok.png",
+      "at": "2026-12-05T09:06:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  }
+ },
+ "pure": {
+  "seedQueues": {
+   "officer": [
+    "APP-2026-1284"
+   ],
+   "manager": [
+    "REN-2026-0442"
+   ]
+  },
+  "finalQueues": {
+   "officer": [],
+   "manager": [
+    "REN-2026-0442"
+   ]
+  },
+  "seedChecklist": {
+   "documents": {
+    "verified": 3,
+    "total": 4
+   },
+   "blockers": [
+    "1 required document(s) are not verified.",
+    "Corrective actions from the inspection are still outstanding."
+   ],
+   "complete": false
+  },
+  "seedDocuments": [
+   {
+    "id": "doc-001",
+    "applicationId": "APP-2026-1284",
+    "vesselId": "ves-001",
+    "name": "Tonnage Certificate",
+    "status": "Needs replacement",
+    "required": true
+   },
+   {
+    "id": "doc-002",
+    "applicationId": "APP-2026-1284",
+    "vesselId": "ves-001",
+    "name": "Proof of Ownership",
+    "status": "Verified",
+    "required": true
+   },
+   {
+    "id": "doc-005",
+    "applicationId": "APP-2026-1284",
+    "vesselId": "ves-001",
+    "name": "Builder’s Certificate",
+    "status": "Verified",
+    "required": true
+   },
+   {
+    "id": "doc-006",
+    "applicationId": "APP-2026-1284",
+    "vesselId": "ves-001",
+    "name": "Bill of Sale",
+    "status": "Verified",
+    "required": true
+   }
+  ],
+  "constants": {
+   "categories": [
+    "Incomplete Documents",
+    "Eligibility",
+    "Regulatory Requirement",
+    "Incorrect Information",
+    "Other"
+   ],
+   "responseDays": 14
+  }
+ }
+}

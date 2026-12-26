@@ -1,0 +1,464 @@
+{
+ "files": [
+  {
+   "input": null,
+   "result": "A file is required."
+  },
+  {
+   "input": {
+    "name": ""
+   },
+   "result": "A file is required."
+  },
+  {
+   "input": {
+    "name": "x.docx",
+    "size": 10
+   },
+   "result": "Unsupported format. Use PDF, JPG or PNG."
+  },
+  {
+   "input": {
+    "name": "a.PDF",
+    "size": 1000
+   },
+   "result": null
+  },
+  {
+   "input": {
+    "name": "b.jpeg",
+    "size": 10
+   },
+   "result": null
+  },
+  {
+   "input": {
+    "name": "c.png",
+    "size": 0
+   },
+   "result": "The file is empty."
+  },
+  {
+   "input": {
+    "name": "d.pdf",
+    "size": 11534336
+   },
+   "result": "The file is larger than 10 MB."
+  },
+  {
+   "input": {
+    "name": "e.jpg",
+    "size": 10485760
+   },
+   "result": null
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "draft": {
+    "name": "MV Test",
+    "imo": "IMO 1234567",
+    "flag": "Egypt",
+    "callSign": "SU1234"
+   },
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  },
+  {
+   "step": 1,
+   "draft": {
+    "name": "",
+    "imo": "IMO 1234567",
+    "flag": "Egypt",
+    "callSign": "SU1234"
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "name": "Enter the vessel name."
+    }
+   }
+  },
+  {
+   "step": 1,
+   "draft": {
+    "name": "MV Test",
+    "imo": "IMO 12",
+    "flag": "Egypt",
+    "callSign": "SU1234"
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "imo": "Use the format IMO 1234567."
+    }
+   }
+  },
+  {
+   "step": 1,
+   "draft": {
+    "name": "MV Test",
+    "imo": "IMO 1234567",
+    "flag": "",
+    "callSign": "SU1234"
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "flag": "Enter the flag state."
+    }
+   }
+  },
+  {
+   "step": 1,
+   "draft": {
+    "name": "MV Test",
+    "imo": "IMO 1234567",
+    "flag": "Egypt",
+    "callSign": "TOOLONGCALLSIGN"
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "callSign": "Call sign is at most 10 characters."
+    }
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "Cargo Vessel",
+    "grossTonnage": 1200,
+    "netTonnage": 800,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 2010
+   },
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "Cargo Vessel",
+    "grossTonnage": 1200,
+    "netTonnage": 2000,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 2010
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "netTonnage": "Net tonnage cannot exceed gross tonnage."
+    }
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "Cargo Vessel",
+    "grossTonnage": 0,
+    "netTonnage": 0,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 2010
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "grossTonnage": "Enter the gross tonnage.",
+     "netTonnage": "Enter the net tonnage."
+    }
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "Cargo Vessel",
+    "grossTonnage": 1200,
+    "netTonnage": 800,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 1800
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "yearBuilt": "Enter a year between 1900 and 2026."
+    }
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "Cargo Vessel",
+    "grossTonnage": 1200,
+    "netTonnage": 800,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 2027
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "yearBuilt": "Enter a year between 1900 and 2026."
+    }
+   }
+  },
+  {
+   "step": 2,
+   "draft": {
+    "type": "",
+    "grossTonnage": 1200,
+    "netTonnage": 800,
+    "length": 90,
+    "breadth": 14,
+    "draft": 6,
+    "engine": "Diesel",
+    "builder": "Yard",
+    "yearBuilt": 2010
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "type": "Select the vessel type."
+    }
+   }
+  },
+  {
+   "step": 3,
+   "draft": {
+    "ownerType": "owner",
+    "proofOfOwnership": {
+     "name": "deed.pdf",
+     "size": 1000
+    }
+   },
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  },
+  {
+   "step": 3,
+   "draft": {
+    "ownerType": "government",
+    "proofOfOwnership": {
+     "name": "deed.pdf",
+     "size": 1000
+    }
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "ownerType": "Select the owner: individual or company."
+    }
+   }
+  },
+  {
+   "step": 3,
+   "draft": {
+    "ownerType": "owner"
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "proofOfOwnership": "Attach proof of ownership."
+    }
+   }
+  },
+  {
+   "step": 3,
+   "draft": {
+    "ownerType": "owner",
+    "proofOfOwnership": {
+     "name": "deed.docx",
+     "size": 5
+    }
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "proofOfOwnership": "Unsupported format. Use PDF, JPG or PNG."
+    }
+   }
+  },
+  {
+   "step": 4,
+   "draft": {
+    "files": {
+     "Tonnage certificate": {
+      "name": "t.pdf",
+      "size": 9
+     },
+     "Bill of sale": {
+      "name": "b.pdf",
+      "size": 9
+     }
+    }
+   },
+   "req": [
+    {
+     "name": "Tonnage certificate"
+    },
+    {
+     "name": "Bill of sale"
+    }
+   ],
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  },
+  {
+   "step": 4,
+   "draft": {
+    "files": {
+     "Tonnage certificate": {
+      "name": "t.pdf",
+      "size": 9
+     }
+    }
+   },
+   "req": [
+    {
+     "name": "Tonnage certificate"
+    },
+    {
+     "name": "Bill of sale"
+    }
+   ],
+   "result": {
+    "valid": false,
+    "errors": {
+     "Bill of sale": "Bill of sale is required."
+    }
+   }
+  },
+  {
+   "step": 4,
+   "draft": {
+    "files": {
+     "Tonnage certificate": {
+      "name": "t.pdf",
+      "size": 9
+     },
+     "Bill of sale": {
+      "name": "b.docx",
+      "size": 9
+     }
+    }
+   },
+   "req": [
+    {
+     "name": "Tonnage certificate"
+    },
+    {
+     "name": "Bill of sale"
+    }
+   ],
+   "result": {
+    "valid": false,
+    "errors": {
+     "Bill of sale": "Unsupported format. Use PDF, JPG or PNG."
+    }
+   }
+  },
+  {
+   "step": 5,
+   "draft": {
+    "declaration": false
+   },
+   "result": {
+    "valid": false,
+    "errors": {
+     "declaration": "You must confirm the declaration before continuing."
+    }
+   }
+  },
+  {
+   "step": 5,
+   "draft": {
+    "declaration": true
+   },
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  },
+  {
+   "step": 6,
+   "draft": {},
+   "result": {
+    "valid": true,
+    "errors": {}
+   }
+  }
+ ],
+ "summaries": [
+  {
+   "service": "Register New Vessel",
+   "vessel": "MV Test",
+   "currentStep": "Technical information",
+   "estimatedFee": 2600,
+   "currency": "EGP",
+   "estimatedTime": "10–15 working days"
+  },
+  {
+   "service": "Register New Vessel",
+   "vessel": "Not entered yet",
+   "currentStep": "Eligibility",
+   "estimatedFee": 2100,
+   "currency": "EGP",
+   "estimatedTime": "10–15 working days"
+  },
+  {
+   "service": "Register New Vessel",
+   "vessel": "Not entered yet",
+   "currentStep": "Submission confirmation",
+   "estimatedFee": 2100,
+   "currency": "EGP",
+   "estimatedTime": "10–15 working days"
+  }
+ ],
+ "fileRules": {
+  "extensions": [
+   "pdf",
+   "jpg",
+   "jpeg",
+   "png"
+  ],
+  "maxBytes": 10485760
+ },
+ "steps_names": [
+  "Eligibility",
+  "Vessel identity",
+  "Technical information",
+  "Ownership",
+  "Documents",
+  "Review and declaration",
+  "Payment",
+  "Submission confirmation"
+ ]
+}

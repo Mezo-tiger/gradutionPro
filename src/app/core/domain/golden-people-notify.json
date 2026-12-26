@@ -1,0 +1,1738 @@
+{
+ "steps": {
+  "invitationScenario": [
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "bad",
+      "name": "X",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "a@sea.example.test",
+      "name": "",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "a@sea.example.test",
+      "name": "A",
+      "vesselIds": []
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "a@sea.example.test",
+      "name": "A",
+      "vesselIds": [
+       "ves-002"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "a@sea.example.test",
+      "name": "A",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:officer",
+     "$now"
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "sarah@authority.example.test",
+      "name": "S",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "fleet@albahri.example.test",
+      "name": "Fleet One",
+      "access": "Fleet manager"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:08:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "x@gmail.com",
+      "name": "X",
+      "access": "Viewer"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:09:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "y@albahri.example.test",
+      "name": "Y",
+      "access": "Admin"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:10:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "z@albahri.example.test",
+      "name": "Z",
+      "access": "Viewer"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:11:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "fleet@albahri.example.test",
+      "name": "Fleet One",
+      "access": "Viewer"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:12:00Z"
+   },
+   {
+    "fn": "inviteTeamMember",
+    "args": [
+     {
+      "email": "maha@albahri.example.test",
+      "name": "Maha",
+      "access": "Viewer"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:13:00Z"
+   },
+   {
+    "fn": "acceptInvitation",
+    "args": [
+     "INV-001",
+     {
+      "name": ""
+     },
+     "$now"
+    ],
+    "at": "2026-12-05T09:14:00Z"
+   },
+   {
+    "fn": "acceptInvitation",
+    "args": [
+     "INV-002",
+     {
+      "name": "Fleet One Full"
+     },
+     "$now"
+    ],
+    "at": "2026-12-05T09:15:00Z"
+   },
+   {
+    "fn": "acceptInvitation",
+    "args": [
+     "INV-002",
+     {
+      "name": "Again"
+     },
+     "$now"
+    ],
+    "at": "2026-12-05T09:16:00Z"
+   },
+   {
+    "fn": "acceptInvitation",
+    "args": [
+     "INV-999",
+     {
+      "name": "x"
+     },
+     "$now"
+    ],
+    "at": "2026-12-05T09:17:00Z"
+   },
+   {
+    "fn": "revokeInvitation",
+    "args": [
+     "INV-001",
+     {
+      "reason": ""
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:18:00Z"
+   },
+   {
+    "fn": "revokeInvitation",
+    "args": [
+     "INV-001",
+     {
+      "reason": "Left the company"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:19:00Z"
+   },
+   {
+    "fn": "revokeInvitation",
+    "args": [
+     "INV-001",
+     {
+      "reason": "Again"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:20:00Z"
+   },
+   {
+    "fn": "revokeInvitation",
+    "args": [
+     "INV-002",
+     {
+      "reason": "Not mine"
+     },
+     "$actor:officer",
+     "$now"
+    ],
+    "at": "2026-12-05T09:21:00Z"
+   },
+   {
+    "fn": "revokeInvitation",
+    "args": [
+     "INV-002",
+     {
+      "reason": "Replaced"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "at": "2026-12-05T09:22:00Z"
+   },
+   {
+    "fn": "inviteAgent",
+    "args": [
+     {
+      "email": "agent.two@sea.example.test",
+      "name": "Two",
+      "vesselIds": [
+       "ves-001"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "at": "2026-12-05T09:23:00Z"
+   },
+   {
+    "fn": "acceptInvitation",
+    "args": [
+     "INV-003",
+     {
+      "name": "Two"
+     },
+     "$now"
+    ],
+    "at": "2026-12-14T09:00:00Z"
+   },
+   {
+    "fn": "listInvitations",
+    "args": [
+     "$actor:owner"
+    ],
+    "at": "2026-12-05T09:24:00Z"
+   },
+   {
+    "fn": "listInvitations",
+    "args": [
+     "$actor:company"
+    ],
+    "at": "2026-12-05T09:25:00Z"
+   }
+  ],
+  "notifyScenario": [
+   {
+    "fn": "runReminders",
+    "args": [
+     "$now"
+    ],
+    "at": "2026-12-03T06:00:00Z"
+   },
+   {
+    "fn": "runReminders",
+    "args": [
+     "$now"
+    ],
+    "at": "2026-12-03T06:00:00Z"
+   },
+   {
+    "fn": "runReminders",
+    "args": [
+     "$now"
+    ],
+    "at": "2026-12-08T06:00:00Z"
+   },
+   {
+    "fn": "runReminders",
+    "args": [
+     "$now"
+    ],
+    "at": "2026-12-10T06:00:00Z"
+   },
+   {
+    "fn": "runReminders",
+    "args": [
+     "$now"
+    ],
+    "at": "2026-12-30T06:00:00Z"
+   },
+   {
+    "fn": "notificationsFor",
+    "args": [
+     "owner",
+     "$actor:owner"
+    ],
+    "at": "2026-12-30T06:00:00Z"
+   },
+   {
+    "fn": "notificationsFor",
+    "args": [
+     "company",
+     "$actor:company"
+    ],
+    "at": "2026-12-30T06:00:00Z"
+   },
+   {
+    "fn": "notificationsFor",
+    "args": [
+     "company",
+     "$actor:owner"
+    ],
+    "at": "2026-12-30T06:00:00Z"
+   }
+  ]
+ },
+ "setups": [
+  "notifyScenario"
+ ],
+ "results": {
+  "invitationScenario": {
+   "log": [
+    {
+     "fn": "inviteAgent",
+     "ok": true,
+     "result": {
+      "id": "INV-001",
+      "kind": "agent",
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2026-12-12T09:00:00.000Z",
+      "status": "Revoked",
+      "acceptedBy": "usr-001",
+      "acceptedAt": "2026-12-05T09:14:00.000Z",
+      "revokedAt": "2026-12-05T09:19:00.000Z"
+     }
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "An invitation is already pending for this email."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "Enter a valid email address."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "Enter the agent's name."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "Link the agent to at least one vessel."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "You can only link vessels you own or represent."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "Your role cannot invite authorised agents."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": false,
+     "error": "This email already belongs to another account type."
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": true,
+     "result": {
+      "id": "INV-002",
+      "kind": "team",
+      "email": "fleet@albahri.example.test",
+      "name": "Fleet One",
+      "access": "Fleet manager",
+      "organizationId": "org-001",
+      "createdBy": "usr-company",
+      "createdAt": "2026-12-05T09:08:00.000Z",
+      "expiresAt": "2026-12-12T09:08:00.000Z",
+      "status": "Accepted",
+      "acceptedBy": "usr-002",
+      "acceptedAt": "2026-12-05T09:15:00.000Z"
+     }
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": false,
+     "error": "Team members need a company email address."
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": false,
+     "error": "Choose Fleet manager or Viewer."
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": false,
+     "error": "Only the company account manages the team."
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": false,
+     "error": "An invitation is already pending for this email."
+    },
+    {
+     "fn": "inviteTeamMember",
+     "ok": false,
+     "error": "This email already has an account."
+    },
+    {
+     "fn": "acceptInvitation",
+     "ok": true,
+     "result": {
+      "id": "INV-001",
+      "kind": "agent",
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2026-12-12T09:00:00.000Z",
+      "status": "Revoked",
+      "acceptedBy": "usr-001",
+      "acceptedAt": "2026-12-05T09:14:00.000Z",
+      "revokedAt": "2026-12-05T09:19:00.000Z"
+     }
+    },
+    {
+     "fn": "acceptInvitation",
+     "ok": true,
+     "result": {
+      "id": "INV-002",
+      "kind": "team",
+      "email": "fleet@albahri.example.test",
+      "name": "Fleet One",
+      "access": "Fleet manager",
+      "organizationId": "org-001",
+      "createdBy": "usr-company",
+      "createdAt": "2026-12-05T09:08:00.000Z",
+      "expiresAt": "2026-12-12T09:08:00.000Z",
+      "status": "Accepted",
+      "acceptedBy": "usr-002",
+      "acceptedAt": "2026-12-05T09:15:00.000Z"
+     }
+    },
+    {
+     "fn": "acceptInvitation",
+     "ok": false,
+     "error": "This invitation is accepted."
+    },
+    {
+     "fn": "acceptInvitation",
+     "ok": false,
+     "error": "This invitation does not exist."
+    },
+    {
+     "fn": "revokeInvitation",
+     "ok": false,
+     "error": "Give a reason for revoking."
+    },
+    {
+     "fn": "revokeInvitation",
+     "ok": true,
+     "result": {
+      "id": "INV-001",
+      "kind": "agent",
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2026-12-12T09:00:00.000Z",
+      "status": "Revoked",
+      "acceptedBy": "usr-001",
+      "acceptedAt": "2026-12-05T09:14:00.000Z",
+      "revokedAt": "2026-12-05T09:19:00.000Z"
+     }
+    },
+    {
+     "fn": "revokeInvitation",
+     "ok": false,
+     "error": "An invitation that is revoked cannot be revoked."
+    },
+    {
+     "fn": "revokeInvitation",
+     "ok": false,
+     "error": "Only the inviter or the company's legal owner can revoke this."
+    },
+    {
+     "fn": "revokeInvitation",
+     "ok": false,
+     "error": "An invitation that is accepted cannot be revoked."
+    },
+    {
+     "fn": "inviteAgent",
+     "ok": true,
+     "result": {
+      "id": "INV-003",
+      "kind": "agent",
+      "email": "agent.two@sea.example.test",
+      "name": "Two",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:23:00.000Z",
+      "expiresAt": "2026-12-12T09:23:00.000Z",
+      "status": "Expired"
+     }
+    },
+    {
+     "fn": "acceptInvitation",
+     "ok": false,
+     "error": "This invitation has expired. Ask for a new one."
+    },
+    {
+     "fn": "listInvitations",
+     "ok": true,
+     "result": [
+      {
+       "id": "INV-001",
+       "kind": "agent",
+       "email": "agent.new@sea.example.test",
+       "name": "Layla",
+       "vesselIds": [
+        "ves-001"
+       ],
+       "organizationId": null,
+       "ownerId": "own-001",
+       "createdBy": "usr-owner",
+       "createdAt": "2026-12-05T09:00:00.000Z",
+       "expiresAt": "2026-12-12T09:00:00.000Z",
+       "status": "Revoked",
+       "acceptedBy": "usr-001",
+       "acceptedAt": "2026-12-05T09:14:00.000Z",
+       "revokedAt": "2026-12-05T09:19:00.000Z"
+      },
+      {
+       "id": "INV-003",
+       "kind": "agent",
+       "email": "agent.two@sea.example.test",
+       "name": "Two",
+       "vesselIds": [
+        "ves-001"
+       ],
+       "organizationId": null,
+       "ownerId": "own-001",
+       "createdBy": "usr-owner",
+       "createdAt": "2026-12-05T09:23:00.000Z",
+       "expiresAt": "2026-12-12T09:23:00.000Z",
+       "status": "Expired"
+      }
+     ]
+    },
+    {
+     "fn": "listInvitations",
+     "ok": true,
+     "result": [
+      {
+       "id": "INV-002",
+       "kind": "team",
+       "email": "fleet@albahri.example.test",
+       "name": "Fleet One",
+       "access": "Fleet manager",
+       "organizationId": "org-001",
+       "createdBy": "usr-company",
+       "createdAt": "2026-12-05T09:08:00.000Z",
+       "expiresAt": "2026-12-12T09:08:00.000Z",
+       "status": "Accepted",
+       "acceptedBy": "usr-002",
+       "acceptedAt": "2026-12-05T09:15:00.000Z"
+      }
+     ]
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     },
+     {
+      "id": "usr-001",
+      "name": "Layla",
+      "role": "agent",
+      "email": "agent.new@sea.example.test",
+      "status": "Active",
+      "invitedBy": "usr-owner",
+      "createdAt": "2026-12-05T09:14:00.000Z",
+      "revoked": true
+     },
+     {
+      "id": "usr-002",
+      "name": "Fleet One Full",
+      "role": "company",
+      "email": "fleet@albahri.example.test",
+      "organizationId": "org-001",
+      "teamAccess": "Fleet manager",
+      "status": "Active",
+      "invitedBy": "usr-company",
+      "createdAt": "2026-12-05T09:15:00.000Z"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active",
+      "agentIds": []
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active",
+      "agentIds": []
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active",
+      "agentIds": []
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring",
+      "agentIds": []
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration",
+      "agentIds": []
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     },
+     {
+      "id": "team-003",
+      "organizationId": "org-001",
+      "userId": "usr-002",
+      "name": "Fleet One Full",
+      "email": "fleet@albahri.example.test",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-owner",
+      "action": "INVITE_AGENT",
+      "entity": "INV-001",
+      "reason": "agent.new@sea.example.test → ves-001",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-company",
+      "action": "INVITE_TEAM_MEMBER",
+      "entity": "INV-002",
+      "reason": "fleet@albahri.example.test as Fleet manager",
+      "at": "2026-12-05T09:08:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-001",
+      "action": "ACCEPT_INVITATION",
+      "entity": "INV-001",
+      "reason": "agent",
+      "at": "2026-12-05T09:14:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-002",
+      "action": "ACCEPT_INVITATION",
+      "entity": "INV-002",
+      "reason": "team",
+      "at": "2026-12-05T09:15:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-owner",
+      "action": "REVOKE_INVITATION",
+      "entity": "INV-001",
+      "reason": "Left the company",
+      "at": "2026-12-05T09:19:00.000Z"
+     },
+     {
+      "id": "aud-007",
+      "actorId": "usr-owner",
+      "action": "INVITE_AGENT",
+      "entity": "INV-003",
+      "reason": "agent.two@sea.example.test → ves-001",
+      "at": "2026-12-05T09:23:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "invitations": [
+     {
+      "id": "INV-001",
+      "kind": "agent",
+      "email": "agent.new@sea.example.test",
+      "name": "Layla",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2026-12-12T09:00:00.000Z",
+      "status": "Revoked",
+      "acceptedBy": "usr-001",
+      "acceptedAt": "2026-12-05T09:14:00.000Z",
+      "revokedAt": "2026-12-05T09:19:00.000Z"
+     },
+     {
+      "id": "INV-002",
+      "kind": "team",
+      "email": "fleet@albahri.example.test",
+      "name": "Fleet One",
+      "access": "Fleet manager",
+      "organizationId": "org-001",
+      "createdBy": "usr-company",
+      "createdAt": "2026-12-05T09:08:00.000Z",
+      "expiresAt": "2026-12-12T09:08:00.000Z",
+      "status": "Accepted",
+      "acceptedBy": "usr-002",
+      "acceptedAt": "2026-12-05T09:15:00.000Z"
+     },
+     {
+      "id": "INV-003",
+      "kind": "agent",
+      "email": "agent.two@sea.example.test",
+      "name": "Two",
+      "vesselIds": [
+       "ves-001"
+      ],
+      "organizationId": null,
+      "ownerId": "own-001",
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:23:00.000Z",
+      "expiresAt": "2026-12-12T09:23:00.000Z",
+      "status": "Expired"
+     }
+    ]
+   }
+  },
+  "notifyScenario": {
+   "log": [
+    {
+     "fn": "runReminders",
+     "ok": true,
+     "result": 3
+    },
+    {
+     "fn": "runReminders",
+     "ok": true,
+     "result": 0
+    },
+    {
+     "fn": "runReminders",
+     "ok": true,
+     "result": 0
+    },
+    {
+     "fn": "runReminders",
+     "ok": true,
+     "result": 0
+    },
+    {
+     "fn": "runReminders",
+     "ok": true,
+     "result": 0
+    },
+    {
+     "fn": "notificationsFor",
+     "ok": true,
+     "result": [
+      {
+       "id": "not-001",
+       "role": "owner",
+       "title": "Additional information required",
+       "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+       "read": false
+      },
+      {
+       "id": "not-005",
+       "role": "owner",
+       "ownerId": "own-001",
+       "organizationId": null,
+       "kind": "payment-due",
+       "text": {
+        "en": "Invoice INV-9 is overdue",
+        "ar": "الفاتورة INV-9 متأخرة"
+       },
+       "title": "Invoice INV-9 is overdue",
+       "body": "",
+       "link": "#/owner/payments",
+       "read": false,
+       "createdAt": "2026-12-03T06:00:00.000Z",
+       "key": "pay:INV-9"
+      }
+     ]
+    },
+    {
+     "fn": "notificationsFor",
+     "ok": true,
+     "result": [
+      {
+       "id": "not-003",
+       "role": "company",
+       "ownerId": null,
+       "organizationId": "org-001",
+       "kind": "certificate-expiry",
+       "text": {
+        "en": "SAF-2025-11290 expires in 30 days or less",
+        "ar": "الشهادة SAF-2025-11290 تنتهي خلال 30 يوماً أو أقل"
+       },
+       "title": "SAF-2025-11290 expires in 30 days or less",
+       "body": "",
+       "link": "#/company/certificates",
+       "read": false,
+       "createdAt": "2026-12-03T06:00:00.000Z",
+       "key": "cert:cert-002:30"
+      },
+      {
+       "id": "not-004",
+       "role": "company",
+       "ownerId": null,
+       "organizationId": "org-001",
+       "kind": "certificate-expiry",
+       "text": {
+        "en": "PAS-2025-29804 expires in 30 days or less",
+        "ar": "الشهادة PAS-2025-29804 تنتهي خلال 30 يوماً أو أقل"
+       },
+       "title": "PAS-2025-29804 expires in 30 days or less",
+       "body": "",
+       "link": "#/company/certificates",
+       "read": false,
+       "createdAt": "2026-12-03T06:00:00.000Z",
+       "key": "cert:cert-004:30"
+      }
+     ]
+    },
+    {
+     "fn": "notificationsFor",
+     "ok": true,
+     "result": []
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [
+     {
+      "id": "INV-9",
+      "applicationId": "APP-2026-1284",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "amount": 100,
+      "status": "Outstanding",
+      "createdAt": "2026-11-01T00:00:00Z"
+     }
+    ],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     },
+     {
+      "id": "not-003",
+      "role": "company",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "kind": "certificate-expiry",
+      "text": {
+       "en": "SAF-2025-11290 expires in 30 days or less",
+       "ar": "الشهادة SAF-2025-11290 تنتهي خلال 30 يوماً أو أقل"
+      },
+      "title": "SAF-2025-11290 expires in 30 days or less",
+      "body": "",
+      "link": "#/company/certificates",
+      "read": false,
+      "createdAt": "2026-12-03T06:00:00.000Z",
+      "key": "cert:cert-002:30"
+     },
+     {
+      "id": "not-004",
+      "role": "company",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "kind": "certificate-expiry",
+      "text": {
+       "en": "PAS-2025-29804 expires in 30 days or less",
+       "ar": "الشهادة PAS-2025-29804 تنتهي خلال 30 يوماً أو أقل"
+      },
+      "title": "PAS-2025-29804 expires in 30 days or less",
+      "body": "",
+      "link": "#/company/certificates",
+      "read": false,
+      "createdAt": "2026-12-03T06:00:00.000Z",
+      "key": "cert:cert-004:30"
+     },
+     {
+      "id": "not-005",
+      "role": "owner",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "kind": "payment-due",
+      "text": {
+       "en": "Invoice INV-9 is overdue",
+       "ar": "الفاتورة INV-9 متأخرة"
+      },
+      "title": "Invoice INV-9 is overdue",
+      "body": "",
+      "link": "#/owner/payments",
+      "read": false,
+      "createdAt": "2026-12-03T06:00:00.000Z",
+      "key": "pay:INV-9"
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "notificationLog": [
+     "cert:cert-002:30",
+     "cert:cert-004:30",
+     "pay:INV-9"
+    ]
+   }
+  }
+ },
+ "pure": {
+  "invoiceDueDays": 14,
+  "notificationTexts": [
+   [
+    "Additional information required",
+    "Additional information required"
+   ],
+   [
+    "Renewal recommendation received",
+    "Renewal recommendation received"
+   ],
+   [
+    "SAF-2025-11290 expires in 30 days or less",
+    "الشهادة SAF-2025-11290 تنتهي خلال 30 يوماً أو أقل"
+   ],
+   [
+    "PAS-2025-29804 expires in 30 days or less",
+    "الشهادة PAS-2025-29804 تنتهي خلال 30 يوماً أو أقل"
+   ],
+   [
+    "Invoice INV-9 is overdue",
+    "الفاتورة INV-9 متأخرة"
+   ]
+  ],
+  "activeAfterInvitations": [
+   "INV-001",
+   "INV-003"
+  ]
+ }
+}

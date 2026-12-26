@@ -1,0 +1,1375 @@
+{
+ "acct": {
+  "log": [
+   {
+    "fn": "registerAccount",
+    "ok": true,
+    "result": {
+     "id": "usr-001",
+     "name": "Layla Hassan",
+     "role": "owner",
+     "email": "layla@example.test",
+     "phone": "01012345678",
+     "language": "Arabic",
+     "identifier": "29801011234567",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "ownerId": "own-002"
+    }
+   },
+   {
+    "fn": "registerAccount",
+    "ok": true,
+    "result": {
+     "id": "usr-002",
+     "name": "Omar",
+     "role": "company",
+     "email": "omar@nilemarine.example.test",
+     "phone": "01112345678",
+     "language": "English",
+     "identifier": "CR-44821",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Pending verification",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "organizationId": "org-003"
+    }
+   },
+   {
+    "fn": "registerAccount",
+    "ok": true,
+    "result": {
+     "id": "usr-003",
+     "name": "Capt. Reem",
+     "role": "professional",
+     "email": "reem@example.test",
+     "phone": "01212345678",
+     "language": "English",
+     "identifier": "LIC-7781",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "licenceNumber": "LIC-7781",
+     "licenceStatus": "Pending verification"
+    }
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "An account with this email already exists."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "An account with this identifier already exists."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "Enter your full name."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "The national ID must be exactly 14 digits."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "Enter a valid commercial registration number (5 to 20 characters)."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "Enter an Egyptian mobile number, for example 01012345678."
+   },
+   {
+    "fn": "registerAccount",
+    "ok": false,
+    "error": "Select an account type."
+   },
+   {
+    "fn": "pendingVerificationsFor",
+    "ok": true,
+    "result": [
+     {
+      "id": "usr-002",
+      "name": "Omar",
+      "role": "company",
+      "email": "omar@nilemarine.example.test",
+      "phone": "01112345678",
+      "language": "English",
+      "identifier": "CR-44821",
+      "emailVerified": true,
+      "twoFactorEnabled": true,
+      "status": "Pending verification",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "organizationId": "org-003"
+     }
+    ]
+   },
+   {
+    "fn": "pendingVerificationsFor",
+    "ok": true,
+    "result": [
+     {
+      "id": "usr-003",
+      "name": "Capt. Reem",
+      "role": "professional",
+      "email": "reem@example.test",
+      "phone": "01212345678",
+      "language": "English",
+      "identifier": "LIC-7781",
+      "emailVerified": true,
+      "twoFactorEnabled": true,
+      "status": "Active",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "licenceNumber": "LIC-7781",
+      "licenceStatus": "Pending verification"
+     }
+    ]
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "Choose approve or reject."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "Only an administrator verifies maritime licences."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "Only company and professional accounts need verification."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "Account not found."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": true,
+    "result": {
+     "id": "usr-002",
+     "name": "Omar",
+     "role": "company",
+     "email": "omar@nilemarine.example.test",
+     "phone": "01112345678",
+     "language": "English",
+     "identifier": "CR-44821",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "organizationId": "org-003"
+    }
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "Only an officer verifies company registrations."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": false,
+    "error": "A written reason is required to reject a verification."
+   },
+   {
+    "fn": "decideAccountVerification",
+    "ok": true,
+    "result": {
+     "id": "usr-003",
+     "name": "Capt. Reem",
+     "role": "professional",
+     "email": "reem@example.test",
+     "phone": "01212345678",
+     "language": "English",
+     "identifier": "LIC-7781",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "licenceNumber": "LIC-7781",
+     "licenceStatus": "Verified"
+    }
+   },
+   {
+    "fn": "pendingVerificationsFor",
+    "ok": true,
+    "result": []
+   }
+  ],
+  "state": {
+   "version": 3,
+   "activeRole": "public",
+   "language": "en",
+   "users": [
+    {
+     "id": "usr-owner",
+     "name": "Ahmed Al-Farsi",
+     "role": "owner",
+     "ownerId": "own-001",
+     "email": "ahmed@example.test"
+    },
+    {
+     "id": "usr-company",
+     "name": "Maha Al-Harthy",
+     "role": "company",
+     "organizationId": "org-001",
+     "email": "maha@albahri.example.test"
+    },
+    {
+     "id": "usr-officer",
+     "name": "Sarah Al-Amri",
+     "role": "officer",
+     "email": "sarah@authority.example.test"
+    },
+    {
+     "id": "usr-manager",
+     "name": "Khalid Al-Busaidi",
+     "role": "manager",
+     "email": "khalid@authority.example.test"
+    },
+    {
+     "id": "usr-admin",
+     "name": "Noor Al-Rawahi",
+     "role": "admin",
+     "email": "noor@platform.example.test"
+    },
+    {
+     "id": "usr-agent",
+     "name": "Yusuf Al-Lawati",
+     "role": "agent",
+     "email": "agent@example.test",
+     "linkedVesselIds": [
+      "ves-001"
+     ]
+    },
+    {
+     "id": "usr-professional",
+     "name": "Dr. Ali Al-Zadjali",
+     "role": "professional",
+     "email": "professional@example.test",
+     "licenceNumber": "MP-20417",
+     "licenceStatus": "Verified"
+    },
+    {
+     "id": "usr-001",
+     "name": "Layla Hassan",
+     "role": "owner",
+     "email": "layla@example.test",
+     "phone": "01012345678",
+     "language": "Arabic",
+     "identifier": "29801011234567",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "ownerId": "own-002"
+    },
+    {
+     "id": "usr-002",
+     "name": "Omar",
+     "role": "company",
+     "email": "omar@nilemarine.example.test",
+     "phone": "01112345678",
+     "language": "English",
+     "identifier": "CR-44821",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "organizationId": "org-003"
+    },
+    {
+     "id": "usr-003",
+     "name": "Capt. Reem",
+     "role": "professional",
+     "email": "reem@example.test",
+     "phone": "01212345678",
+     "language": "English",
+     "identifier": "LIC-7781",
+     "emailVerified": true,
+     "twoFactorEnabled": true,
+     "status": "Active",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "licenceNumber": "LIC-7781",
+     "licenceStatus": "Verified"
+    }
+   ],
+   "organizations": [
+    {
+     "id": "org-001",
+     "name": "Al Bahri Shipping LLC",
+     "legalOwnerId": "usr-company",
+     "status": "Active"
+    },
+    {
+     "id": "org-002",
+     "name": "Gulf Marine Logistics SAOC",
+     "legalOwnerId": "usr-other",
+     "status": "Active"
+    },
+    {
+     "id": "org-003",
+     "name": "Nile Marine",
+     "registrationNumber": "CR-44821",
+     "legalOwnerId": "usr-002",
+     "status": "Active"
+    }
+   ],
+   "vessels": [
+    {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ]
+    },
+    {
+     "id": "ves-002",
+     "name": "MV Al Bahri",
+     "imo": "IMO 9274419",
+     "registration": "OM-18732",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Bulk Carrier",
+     "grossTonnage": 32000,
+     "status": "Active"
+    },
+    {
+     "id": "ves-003",
+     "name": "MV Duqm Trader",
+     "imo": "IMO 9156208",
+     "registration": "OM-51190",
+     "ownerId": null,
+     "organizationId": "org-002",
+     "type": "Tanker",
+     "grossTonnage": 9800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-004",
+     "name": "MV Salalah Pearl",
+     "imo": "IMO 9651215",
+     "registration": "OM-33210",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Container Vessel",
+     "grossTonnage": 15800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-005",
+     "name": "MV Muscat Wave",
+     "imo": "IMO 9472018",
+     "registration": "OM-29804",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Passenger Vessel",
+     "grossTonnage": 480,
+     "status": "Registration expiring"
+    },
+    {
+     "id": "ves-006",
+     "name": "MV Nizwa Horizon",
+     "imo": "IMO 9712247",
+     "registration": "Pending",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Fishing Vessel",
+     "grossTonnage": 120,
+     "status": "Pending registration"
+    }
+   ],
+   "applications": [
+    {
+     "id": "APP-2026-1284",
+     "serviceId": "svc-register",
+     "vesselId": "ves-001",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "status": "Additional Information Required",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": null,
+     "managerDecision": null,
+     "requiredDocumentsVerified": false,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Additional information requested",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T11:10:00.000Z"
+      },
+      {
+       "label": "Application submitted",
+       "actor": "Ahmed Al-Farsi",
+       "at": "2026-11-28T09:30:00.000Z"
+      }
+     ]
+    },
+    {
+     "id": "REN-2026-0442",
+     "serviceId": "svc-renew",
+     "vesselId": "ves-002",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "certificateId": "cert-002",
+     "status": "Recommended",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": {
+      "decision": "approve",
+      "note": "Documents and inspection outcome verified.",
+      "officerId": "usr-officer",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     "managerDecision": null,
+     "requiredDocumentsVerified": true,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Officer recommended approval",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      {
+       "label": "Renewal submitted",
+       "actor": "Maha Al-Harthy",
+       "at": "2026-11-29T08:20:00.000Z"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "doc-001",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Tonnage Certificate",
+     "status": "Needs replacement",
+     "required": true
+    },
+    {
+     "id": "doc-002",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Proof of Ownership",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-003",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Latest Inspection Report",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-004",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Insurance Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-005",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Builder’s Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-006",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Bill of Sale",
+     "status": "Verified",
+     "required": true
+    }
+   ],
+   "invoices": [],
+   "payments": [],
+   "certificates": [
+    {
+     "id": "cert-001",
+     "number": "COR-2022-45821",
+     "vesselId": "ves-001",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2022-09-12",
+     "expiresAt": "2027-09-12"
+    },
+    {
+     "id": "cert-002",
+     "number": "SAF-2025-11290",
+     "vesselId": "ves-002",
+     "applicationId": null,
+     "type": "Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-18",
+     "expiresAt": "2026-12-18"
+    },
+    {
+     "id": "cert-003",
+     "number": "COR-2023-33210",
+     "vesselId": "ves-004",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2023-04-02",
+     "expiresAt": "2028-04-02"
+    },
+    {
+     "id": "cert-004",
+     "number": "PAS-2025-29804",
+     "vesselId": "ves-005",
+     "applicationId": null,
+     "type": "Passenger Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-30",
+     "expiresAt": "2026-12-30"
+    }
+   ],
+   "inspections": [
+    {
+     "id": "ins-001",
+     "vesselId": "ves-001",
+     "applicationId": "APP-2026-1284",
+     "status": "Conditional",
+     "scheduledAt": "2026-12-08T09:00:00.000Z",
+     "outcome": "Minor finding"
+    },
+    {
+     "id": "ins-002",
+     "vesselId": "ves-002",
+     "applicationId": "REN-2026-0442",
+     "status": "Passed",
+     "scheduledAt": "2026-11-24T10:30:00.000Z",
+     "outcome": "Passed"
+    }
+   ],
+   "notifications": [
+    {
+     "id": "not-001",
+     "role": "owner",
+     "title": "Additional information required",
+     "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+     "read": false
+    },
+    {
+     "id": "not-002",
+     "role": "manager",
+     "title": "Renewal recommendation received",
+     "body": "REN-2026-0442 is ready for a financial decision.",
+     "read": false
+    },
+    {
+     "id": "not-003",
+     "role": "admin",
+     "title": "Licence verification requested",
+     "body": "Capt. Reem submitted licence LIC-7781.",
+     "read": false
+    }
+   ],
+   "team": [
+    {
+     "id": "team-001",
+     "organizationId": "org-001",
+     "name": "Maha Al-Harthy",
+     "access": "Legal owner",
+     "status": "Active"
+    },
+    {
+     "id": "team-002",
+     "organizationId": "org-001",
+     "name": "Yusuf Al-Lawati",
+     "access": "Fleet manager",
+     "status": "Active"
+    }
+   ],
+   "audit": [
+    {
+     "id": "aud-001",
+     "actorId": "usr-officer",
+     "action": "RECOMMEND_APPROVAL",
+     "entity": "REN-2026-0442",
+     "reason": "Documents and inspection outcome verified.",
+     "at": "2026-11-30T13:00:00.000Z"
+    },
+    {
+     "id": "aud-002",
+     "actorId": "usr-001",
+     "action": "REGISTER_ACCOUNT",
+     "entity": "usr-001",
+     "reason": "owner",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-003",
+     "actorId": "usr-002",
+     "action": "REGISTER_ACCOUNT",
+     "entity": "usr-002",
+     "reason": "company",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-004",
+     "actorId": "usr-003",
+     "action": "REGISTER_ACCOUNT",
+     "entity": "usr-003",
+     "reason": "professional",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-005",
+     "actorId": "usr-officer",
+     "action": "VERIFY_ACCOUNT",
+     "entity": "usr-002",
+     "reason": "approve",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-006",
+     "actorId": "usr-admin",
+     "action": "VERIFY_ACCOUNT",
+     "entity": "usr-003",
+     "reason": "approve",
+     "at": "2026-12-05T09:00:00.000Z"
+    }
+   ],
+   "updatedAt": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ "claims": {
+  "log": [
+   {
+    "fn": "submitClaim",
+    "ok": false,
+    "error": "No vessel matches that IMO or registration number."
+   },
+   {
+    "fn": "submitClaim",
+    "ok": false,
+    "error": "Describe the basis of your ownership."
+   },
+   {
+    "fn": "submitClaim",
+    "ok": false,
+    "error": "This vessel is already linked to your account."
+   },
+   {
+    "fn": "submitClaim",
+    "ok": true,
+    "result": {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ],
+     "pendingClaim": {
+      "status": "Pending verification",
+      "claimantOwnerId": "own-002",
+      "claimantOrganizationId": null,
+      "basis": "I bought this vessel in 2024",
+      "decidedBy": null,
+      "reason": null
+     }
+    }
+   },
+   {
+    "fn": "submitClaim",
+    "ok": false,
+    "error": "A claim for this vessel is already pending verification."
+   },
+   {
+    "fn": "decideClaim",
+    "ok": false,
+    "error": "A written reason is required to reject a claim."
+   },
+   {
+    "fn": "decideClaim",
+    "ok": false,
+    "error": "There is no claim to decide on this vessel."
+   },
+   {
+    "fn": "decideClaim",
+    "ok": true,
+    "result": {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-002",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ],
+     "pendingClaim": {
+      "status": "Verified",
+      "claimantOwnerId": "own-002",
+      "claimantOrganizationId": null,
+      "basis": "I bought this vessel in 2024",
+      "decidedBy": "usr-officer",
+      "reason": null
+     }
+    }
+   },
+   {
+    "fn": "decideClaim",
+    "ok": false,
+    "error": "A claim in state \"Verified\" cannot move to \"Verified\"."
+   }
+  ],
+  "state": {
+   "version": 3,
+   "activeRole": "public",
+   "language": "en",
+   "users": [
+    {
+     "id": "usr-owner",
+     "name": "Ahmed Al-Farsi",
+     "role": "owner",
+     "ownerId": "own-001",
+     "email": "ahmed@example.test"
+    },
+    {
+     "id": "usr-company",
+     "name": "Maha Al-Harthy",
+     "role": "company",
+     "organizationId": "org-001",
+     "email": "maha@albahri.example.test"
+    },
+    {
+     "id": "usr-officer",
+     "name": "Sarah Al-Amri",
+     "role": "officer",
+     "email": "sarah@authority.example.test"
+    },
+    {
+     "id": "usr-manager",
+     "name": "Khalid Al-Busaidi",
+     "role": "manager",
+     "email": "khalid@authority.example.test"
+    },
+    {
+     "id": "usr-admin",
+     "name": "Noor Al-Rawahi",
+     "role": "admin",
+     "email": "noor@platform.example.test"
+    },
+    {
+     "id": "usr-agent",
+     "name": "Yusuf Al-Lawati",
+     "role": "agent",
+     "email": "agent@example.test",
+     "linkedVesselIds": [
+      "ves-001"
+     ]
+    },
+    {
+     "id": "usr-professional",
+     "name": "Dr. Ali Al-Zadjali",
+     "role": "professional",
+     "email": "professional@example.test",
+     "licenceNumber": "MP-20417",
+     "licenceStatus": "Verified"
+    }
+   ],
+   "organizations": [
+    {
+     "id": "org-001",
+     "name": "Al Bahri Shipping LLC",
+     "legalOwnerId": "usr-company",
+     "status": "Active"
+    },
+    {
+     "id": "org-002",
+     "name": "Gulf Marine Logistics SAOC",
+     "legalOwnerId": "usr-other",
+     "status": "Active"
+    }
+   ],
+   "vessels": [
+    {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-002",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ],
+     "pendingClaim": {
+      "status": "Verified",
+      "claimantOwnerId": "own-002",
+      "claimantOrganizationId": null,
+      "basis": "I bought this vessel in 2024",
+      "decidedBy": "usr-officer",
+      "reason": null
+     }
+    },
+    {
+     "id": "ves-002",
+     "name": "MV Al Bahri",
+     "imo": "IMO 9274419",
+     "registration": "OM-18732",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Bulk Carrier",
+     "grossTonnage": 32000,
+     "status": "Active"
+    },
+    {
+     "id": "ves-003",
+     "name": "MV Duqm Trader",
+     "imo": "IMO 9156208",
+     "registration": "OM-51190",
+     "ownerId": null,
+     "organizationId": "org-002",
+     "type": "Tanker",
+     "grossTonnage": 9800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-004",
+     "name": "MV Salalah Pearl",
+     "imo": "IMO 9651215",
+     "registration": "OM-33210",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Container Vessel",
+     "grossTonnage": 15800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-005",
+     "name": "MV Muscat Wave",
+     "imo": "IMO 9472018",
+     "registration": "OM-29804",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Passenger Vessel",
+     "grossTonnage": 480,
+     "status": "Registration expiring"
+    },
+    {
+     "id": "ves-006",
+     "name": "MV Nizwa Horizon",
+     "imo": "IMO 9712247",
+     "registration": "Pending",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Fishing Vessel",
+     "grossTonnage": 120,
+     "status": "Pending registration"
+    }
+   ],
+   "applications": [
+    {
+     "id": "APP-2026-1284",
+     "serviceId": "svc-register",
+     "vesselId": "ves-001",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "status": "Additional Information Required",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": null,
+     "managerDecision": null,
+     "requiredDocumentsVerified": false,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Additional information requested",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T11:10:00.000Z"
+      },
+      {
+       "label": "Application submitted",
+       "actor": "Ahmed Al-Farsi",
+       "at": "2026-11-28T09:30:00.000Z"
+      }
+     ]
+    },
+    {
+     "id": "REN-2026-0442",
+     "serviceId": "svc-renew",
+     "vesselId": "ves-002",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "certificateId": "cert-002",
+     "status": "Recommended",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": {
+      "decision": "approve",
+      "note": "Documents and inspection outcome verified.",
+      "officerId": "usr-officer",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     "managerDecision": null,
+     "requiredDocumentsVerified": true,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Officer recommended approval",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      {
+       "label": "Renewal submitted",
+       "actor": "Maha Al-Harthy",
+       "at": "2026-11-29T08:20:00.000Z"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "doc-001",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Tonnage Certificate",
+     "status": "Needs replacement",
+     "required": true
+    },
+    {
+     "id": "doc-002",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Proof of Ownership",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-003",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Latest Inspection Report",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-004",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Insurance Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-005",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Builder’s Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-006",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Bill of Sale",
+     "status": "Verified",
+     "required": true
+    }
+   ],
+   "invoices": [],
+   "payments": [],
+   "certificates": [
+    {
+     "id": "cert-001",
+     "number": "COR-2022-45821",
+     "vesselId": "ves-001",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2022-09-12",
+     "expiresAt": "2027-09-12"
+    },
+    {
+     "id": "cert-002",
+     "number": "SAF-2025-11290",
+     "vesselId": "ves-002",
+     "applicationId": null,
+     "type": "Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-18",
+     "expiresAt": "2026-12-18"
+    },
+    {
+     "id": "cert-003",
+     "number": "COR-2023-33210",
+     "vesselId": "ves-004",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2023-04-02",
+     "expiresAt": "2028-04-02"
+    },
+    {
+     "id": "cert-004",
+     "number": "PAS-2025-29804",
+     "vesselId": "ves-005",
+     "applicationId": null,
+     "type": "Passenger Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-30",
+     "expiresAt": "2026-12-30"
+    }
+   ],
+   "inspections": [
+    {
+     "id": "ins-001",
+     "vesselId": "ves-001",
+     "applicationId": "APP-2026-1284",
+     "status": "Conditional",
+     "scheduledAt": "2026-12-08T09:00:00.000Z",
+     "outcome": "Minor finding"
+    },
+    {
+     "id": "ins-002",
+     "vesselId": "ves-002",
+     "applicationId": "REN-2026-0442",
+     "status": "Passed",
+     "scheduledAt": "2026-11-24T10:30:00.000Z",
+     "outcome": "Passed"
+    }
+   ],
+   "notifications": [
+    {
+     "id": "not-001",
+     "role": "owner",
+     "title": "Additional information required",
+     "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+     "read": false
+    },
+    {
+     "id": "not-002",
+     "role": "manager",
+     "title": "Renewal recommendation received",
+     "body": "REN-2026-0442 is ready for a financial decision.",
+     "read": false
+    }
+   ],
+   "team": [
+    {
+     "id": "team-001",
+     "organizationId": "org-001",
+     "name": "Maha Al-Harthy",
+     "access": "Legal owner",
+     "status": "Active"
+    },
+    {
+     "id": "team-002",
+     "organizationId": "org-001",
+     "name": "Yusuf Al-Lawati",
+     "access": "Fleet manager",
+     "status": "Active"
+    }
+   ],
+   "audit": [
+    {
+     "id": "aud-001",
+     "actorId": "usr-officer",
+     "action": "RECOMMEND_APPROVAL",
+     "entity": "REN-2026-0442",
+     "reason": "Documents and inspection outcome verified.",
+     "at": "2026-11-30T13:00:00.000Z"
+    }
+   ],
+   "updatedAt": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ "otp": {
+  "log": [
+   {
+    "fn": "createOtpChallenge",
+    "ok": true,
+    "result": {
+     "code": "550000",
+     "sentAt": 1796461200000,
+     "attempts": 0,
+     "locked": false
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "wrong",
+     "message": "The code is wrong. 4 attempts left."
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "wrong",
+     "message": "The code is wrong. 3 attempts left."
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "wrong",
+     "message": "The code is wrong. 2 attempts left."
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "wrong",
+     "message": "The code is wrong. 1 attempt left."
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "locked",
+     "message": "Too many wrong attempts. Request a new code."
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "locked",
+     "message": "Too many wrong attempts. Request a new code."
+    }
+   },
+   {
+    "fn": "createOtpChallenge",
+    "ok": true,
+    "result": {
+     "code": "550000",
+     "sentAt": 1796461200000,
+     "attempts": 0,
+     "locked": false
+    }
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": false,
+     "reason": "expired",
+     "message": "This code has expired. Request a new one."
+    }
+   },
+   {
+    "fn": "createOtpChallenge",
+    "ok": true,
+    "result": {
+     "code": "550000",
+     "sentAt": 1796461200000,
+     "attempts": 0,
+     "locked": false
+    }
+   },
+   {
+    "fn": "canResendOtp",
+    "ok": true,
+    "result": false
+   },
+   {
+    "fn": "canResendOtp",
+    "ok": true,
+    "result": true
+   },
+   {
+    "fn": "checkOtp",
+    "ok": true,
+    "result": {
+     "ok": true
+    }
+   },
+   {
+    "fn": "validatePassword",
+    "ok": true,
+    "result": {
+     "valid": false,
+     "errors": {
+      "password": "Use at least one letter and one number."
+     }
+    }
+   },
+   {
+    "fn": "validatePassword",
+    "ok": true,
+    "result": {
+     "valid": false,
+     "errors": {
+      "password": "Use at least 8 characters."
+     }
+    }
+   },
+   {
+    "fn": "validatePassword",
+    "ok": true,
+    "result": {
+     "valid": false,
+     "errors": {
+      "password": "Use at least one letter and one number."
+     }
+    }
+   },
+   {
+    "fn": "validatePassword",
+    "ok": true,
+    "result": {
+     "valid": false,
+     "errors": {
+      "password": "Use at least one letter and one number."
+     }
+    }
+   },
+   {
+    "fn": "validatePassword",
+    "ok": true,
+    "result": {
+     "valid": false,
+     "errors": {
+      "confirm": "The passwords do not match."
+     }
+    }
+   },
+   {
+    "fn": "accountTypeOption",
+    "ok": true,
+    "result": {
+     "value": "company",
+     "label": "Company",
+     "role": "company",
+     "identifierLabel": "Commercial registration number"
+    }
+   },
+   {
+    "fn": "accountTypeOption",
+    "ok": true,
+    "result": null
+   }
+  ]
+ },
+ "pure": {
+  "options": [
+   {
+    "value": "owner",
+    "label": "Individual ship owner",
+    "role": "owner",
+    "identifierLabel": "National ID (14 digits)"
+   },
+   {
+    "value": "company",
+    "label": "Company",
+    "role": "company",
+    "identifierLabel": "Commercial registration number"
+   },
+   {
+    "value": "professional",
+    "label": "Maritime professional (licence verification)",
+    "role": "professional",
+    "identifierLabel": "Professional licence number"
+   }
+  ],
+  "otp": {
+   "digits": 6,
+   "validMs": 600000,
+   "resendMs": 45000,
+   "maxAttempts": 5
+  },
+  "claimStatus": {
+   "PENDING": "Pending verification",
+   "VERIFIED": "Verified",
+   "REJECTED": "Rejected"
+  },
+  "claimTransitions": {
+   "Pending verification": [
+    "Verified",
+    "Rejected"
+   ],
+   "Verified": [],
+   "Rejected": []
+  },
+  "orgTransitions": {
+   "Pending verification": [
+    "Active",
+    "Rejected"
+   ],
+   "Active": [],
+   "Rejected": []
+  },
+  "claimPendingSeed": [
+   [
+    "ves-001",
+    false
+   ],
+   [
+    "ves-002",
+    false
+   ],
+   [
+    "ves-003",
+    false
+   ],
+   [
+    "ves-004",
+    false
+   ],
+   [
+    "ves-005",
+    false
+   ],
+   [
+    "ves-006",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1772 @@
+{
+ "cases": [
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": null,
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": true
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": true
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": true
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": true
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": true
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "approve"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": true,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": null,
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "approve",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": null,
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": true
+   },
+   "inv": "Paid",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": null,
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Outstanding",
+   "result": false
+  },
+  {
+   "rec": {
+    "decision": "reject"
+   },
+   "docs": false,
+   "md": "reject",
+   "w": {
+    "approved": false
+   },
+   "inv": "Paid",
+   "result": false
+  }
+ ],
+ "certs": [
+  {
+   "status": null,
+   "result": false
+  },
+  {
+   "status": "Valid",
+   "result": true
+  },
+  {
+   "status": "Expiring Soon",
+   "result": true
+  },
+  {
+   "status": "Expired",
+   "result": false
+  },
+  {
+   "status": "Suspended",
+   "result": false
+  },
+  {
+   "status": "Revoked",
+   "result": false
+  },
+  {
+   "status": "Generated",
+   "result": false
+  }
+ ],
+ "certsNoValid": [
+  {
+   "status": "Valid",
+   "result": true
+  },
+  {
+   "status": "Expired",
+   "result": true
+  }
+ ]
+}

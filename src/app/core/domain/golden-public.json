@@ -1,0 +1,429 @@
+{
+ "precheck": [
+  {
+   "answers": {
+    "vessel-registered": true,
+    "open-request": true,
+    "representative": true
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "The vessel already has an active registration",
+      "nextAction": "If you are the owner, use Claim Existing Vessel after signing in."
+     },
+     {
+      "label": "A request for this vessel is already in progress",
+      "nextAction": "Wait for the open request to finish, or track it after signing in."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": true,
+    "open-request": true,
+    "representative": false
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "The vessel already has an active registration",
+      "nextAction": "If you are the owner, use Claim Existing Vessel after signing in."
+     },
+     {
+      "label": "A request for this vessel is already in progress",
+      "nextAction": "Wait for the open request to finish, or track it after signing in."
+     },
+     {
+      "label": "You are not the owner or an authorised representative",
+      "nextAction": "Ask the owner or company to invite you as an authorised agent."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": true,
+    "open-request": false,
+    "representative": true
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "The vessel already has an active registration",
+      "nextAction": "If you are the owner, use Claim Existing Vessel after signing in."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": true,
+    "open-request": false,
+    "representative": false
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "The vessel already has an active registration",
+      "nextAction": "If you are the owner, use Claim Existing Vessel after signing in."
+     },
+     {
+      "label": "You are not the owner or an authorised representative",
+      "nextAction": "Ask the owner or company to invite you as an authorised agent."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": false,
+    "open-request": true,
+    "representative": true
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "A request for this vessel is already in progress",
+      "nextAction": "Wait for the open request to finish, or track it after signing in."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": false,
+    "open-request": true,
+    "representative": false
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "A request for this vessel is already in progress",
+      "nextAction": "Wait for the open request to finish, or track it after signing in."
+     },
+     {
+      "label": "You are not the owner or an authorised representative",
+      "nextAction": "Ask the owner or company to invite you as an authorised agent."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": false,
+    "open-request": false,
+    "representative": true
+   },
+   "result": {
+    "eligible": true,
+    "failed": []
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": false,
+    "open-request": false,
+    "representative": false
+   },
+   "result": {
+    "eligible": false,
+    "failed": [
+     {
+      "label": "You are not the owner or an authorised representative",
+      "nextAction": "Ask the owner or company to invite you as an authorised agent."
+     }
+    ]
+   }
+  },
+  {
+   "answers": {
+    "vessel-registered": true,
+    "open-request": false
+   },
+   "error": "Answer all three questions."
+  }
+ ],
+ "certChecks": [
+  {
+   "number": "COR-2022-45821",
+   "result": {
+    "found": true,
+    "result": "Valid",
+    "fields": {
+     "number": "COR-2022-45821",
+     "vesselName": "MV Ocean Star",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2022-09-12",
+     "expiryDate": "2027-09-12",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "SAF-2025-11290",
+   "result": {
+    "found": true,
+    "result": "Valid",
+    "fields": {
+     "number": "SAF-2025-11290",
+     "vesselName": "MV Al Bahri",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "COR-2023-33210",
+   "result": {
+    "found": true,
+    "result": "Valid",
+    "fields": {
+     "number": "COR-2023-33210",
+     "vesselName": "MV Salalah Pearl",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2023-04-02",
+     "expiryDate": "2028-04-02",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "PAS-2025-29804",
+   "result": {
+    "found": true,
+    "result": "Valid",
+    "fields": {
+     "number": "PAS-2025-29804",
+     "vesselName": "MV Muscat Wave",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "  cor-2022-45821  ",
+   "result": {
+    "found": true,
+    "result": "Valid",
+    "fields": {
+     "number": "COR-2022-45821",
+     "vesselName": "MV Ocean Star",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2022-09-12",
+     "expiryDate": "2027-09-12",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "NOPE-0001",
+   "result": {
+    "found": false,
+    "verifiedAt": "2026-12-08T10:00:00.000Z"
+   }
+  },
+  {
+   "number": "",
+   "error": "Enter a certificate number."
+  }
+ ],
+ "edgeChecks": [
+  {
+   "number": "COR-2022-45821",
+   "result": {
+    "found": true,
+    "result": "Suspended",
+    "fields": {
+     "number": "COR-2022-45821",
+     "vesselName": "MV Ocean Star",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2022-09-12",
+     "expiryDate": "2027-09-12",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "SAF-2025-11290",
+   "result": {
+    "found": true,
+    "result": "Revoked",
+    "fields": {
+     "number": "SAF-2025-11290",
+     "vesselName": "MV Al Bahri",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  },
+  {
+   "number": "COR-2023-33210",
+   "result": {
+    "found": true,
+    "result": "Expired",
+    "fields": {
+     "number": "COR-2023-33210",
+     "vesselName": "MV Salalah Pearl",
+     "issuingAuthority": "National Maritime Authority",
+     "issueDate": "2023-04-02",
+     "expiryDate": "2026-01-01T00:00:00Z",
+     "verifiedAt": "2026-12-08T10:00:00.000Z"
+    }
+   }
+  }
+ ],
+ "contact": {
+  "log": [
+   {
+    "ok": true,
+    "result": {
+     "reference": "HLP-001"
+    }
+   },
+   {
+    "ok": false,
+    "error": "Enter your name."
+   },
+   {
+    "ok": false,
+    "error": "Enter a valid email address."
+   },
+   {
+    "ok": false,
+    "error": "Choose a topic."
+   },
+   {
+    "ok": false,
+    "error": "Describe your question in at least 20 characters."
+   },
+   {
+    "ok": true,
+    "result": {
+     "reference": "HLP-002"
+    }
+   }
+  ],
+  "state": {
+   "contactMessages": [
+    {
+     "reference": "HLP-001",
+     "name": "Ahmed",
+     "email": "ahmed@example.test",
+     "topic": "Registration",
+     "message": "I cannot finish the registration step two.",
+     "status": "Open",
+     "createdAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+     "reference": "HLP-002",
+     "name": "Maha",
+     "email": "maha@albahri.example.test",
+     "topic": "Payments",
+     "message": "My invoice shows the wrong amount.",
+     "status": "Open",
+     "createdAt": "2026-12-08T10:00:00.000Z"
+    }
+   ]
+  }
+ },
+ "searchResults": [
+  {
+   "query": "",
+   "topic": "",
+   "ids": [
+    "h-01",
+    "h-02",
+    "h-03",
+    "h-04",
+    "h-05",
+    "h-06",
+    "h-07",
+    "h-08",
+    "h-09",
+    "h-10",
+    "h-11",
+    "h-12",
+    "h-13",
+    "h-14",
+    "h-15",
+    "h-16",
+    "h-17",
+    "h-18",
+    "h-19",
+    "h-20",
+    "h-21",
+    "h-22",
+    "h-23",
+    "h-24",
+    "h-25"
+   ]
+  },
+  {
+   "query": "fee",
+   "topic": "",
+   "ids": [
+    "h-13",
+    "h-14",
+    "h-15",
+    "h-16"
+   ]
+  },
+  {
+   "query": "QR",
+   "topic": "",
+   "ids": [
+    "h-19"
+   ]
+  },
+  {
+   "query": "zzz-none",
+   "topic": "",
+   "ids": []
+  },
+  {
+   "query": "",
+   "topic": "Vessels",
+   "ids": [
+    "h-05",
+    "h-06",
+    "h-07"
+   ]
+  },
+  {
+   "query": "renew",
+   "topic": "Certificates and verification",
+   "ids": [
+    "h-20",
+    "h-21"
+   ]
+  },
+  {
+   "query": "  INSPECTION ",
+   "topic": "",
+   "ids": [
+    "h-13",
+    "h-17",
+    "h-18"
+   ]
+  }
+ ],
+ "urls": [
+  "http://x.test/index.html#/public/verify/COR-2022-45821",
+  "http://x.test/i.html#/public/verify/SAF%202025%2F11"
+ ],
+ "now": "2026-12-08T10:00:00.000Z"
+}

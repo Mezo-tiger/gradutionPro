@@ -1,0 +1,1800 @@
+{
+ "perf": {
+  "steps": [
+   [
+    "officerPerformance",
+    [
+     "$now"
+    ]
+   ],
+   [
+    "officerTasks",
+    [
+     "usr-officer",
+     "$now"
+    ]
+   ],
+   [
+    "officerTasks",
+    [
+     "usr-officer",
+     "2026-12-20T10:00:00Z"
+    ]
+   ],
+   [
+    "setTaskDone",
+    [
+     "usr-officer",
+     "review-APP-2026-1284",
+     true,
+     "$now"
+    ]
+   ],
+   [
+    "setTaskDone",
+    [
+     "usr-officer",
+     "sched-ins-901",
+     true,
+     "2026-12-08T11:00:00Z"
+    ]
+   ],
+   [
+    "officerTasksWithState",
+    [
+     "usr-officer",
+     "$now"
+    ]
+   ],
+   [
+    "officerTasksWithState",
+    [
+     "usr-officer",
+     "2026-12-09T10:00:00Z"
+    ]
+   ],
+   [
+    "setTaskDone",
+    [
+     "usr-officer",
+     "sched-ins-901",
+     false,
+     "$now"
+    ]
+   ]
+  ],
+  "setup": "perfSetup",
+  "log": [
+   {
+    "fn": "officerPerformance",
+    "ok": true,
+    "result": [
+     {
+      "officerId": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "assigned": 2,
+      "completed": 1,
+      "pending": 1,
+      "overdue": 1,
+      "averageReviewDays": 1.2,
+      "documentsReviewed": 1
+     }
+    ]
+   },
+   {
+    "fn": "officerTasks",
+    "ok": true,
+    "result": [
+     {
+      "id": "review-APP-2026-1284",
+      "text": "Review APP-2026-1284",
+      "priority": "overdue",
+      "link": "#/officer/application/APP-2026-1284"
+     },
+     {
+      "id": "res-ins-900",
+      "text": "Record the result of inspection ins-900",
+      "priority": "overdue",
+      "link": "#/officer/inspections"
+     },
+     {
+      "id": "doc-doc-900",
+      "text": "Verify Extra doc for APP-2026-1284",
+      "priority": "normal",
+      "link": "#/officer/application/APP-2026-1284"
+     },
+     {
+      "id": "sched-ins-901",
+      "text": "Schedule inspection ins-901",
+      "priority": "normal",
+      "link": "#/officer/inspections"
+     },
+     {
+      "id": "co-usr-co-pending",
+      "text": "Verify company New Co",
+      "priority": "normal",
+      "link": "#/officer/verifications"
+     },
+     {
+      "id": "claim-ves-001",
+      "text": "Decide the ownership claim on MV Ocean Star",
+      "priority": "normal",
+      "link": "#/officer/vessel/ves-001"
+     }
+    ]
+   },
+   {
+    "fn": "officerTasks",
+    "ok": true,
+    "result": [
+     {
+      "id": "review-APP-2026-1284",
+      "text": "Review APP-2026-1284",
+      "priority": "overdue",
+      "link": "#/officer/application/APP-2026-1284"
+     },
+     {
+      "id": "res-ins-900",
+      "text": "Record the result of inspection ins-900",
+      "priority": "overdue",
+      "link": "#/officer/inspections"
+     },
+     {
+      "id": "doc-doc-900",
+      "text": "Verify Extra doc for APP-2026-1284",
+      "priority": "normal",
+      "link": "#/officer/application/APP-2026-1284"
+     },
+     {
+      "id": "sched-ins-901",
+      "text": "Schedule inspection ins-901",
+      "priority": "normal",
+      "link": "#/officer/inspections"
+     },
+     {
+      "id": "co-usr-co-pending",
+      "text": "Verify company New Co",
+      "priority": "normal",
+      "link": "#/officer/verifications"
+     },
+     {
+      "id": "claim-ves-001",
+      "text": "Decide the ownership claim on MV Ocean Star",
+      "priority": "normal",
+      "link": "#/officer/vessel/ves-001"
+     }
+    ]
+   },
+   {
+    "fn": "setTaskDone",
+    "ok": true,
+    "result": {
+     "review-APP-2026-1284": {
+      "doneOn": "2026-12-08",
+      "doneAt": "2026-12-08T10:00:00.000Z"
+     }
+    }
+   },
+   {
+    "fn": "setTaskDone",
+    "ok": true,
+    "result": {
+     "review-APP-2026-1284": {
+      "doneOn": "2026-12-08",
+      "doneAt": "2026-12-08T10:00:00.000Z"
+     },
+     "sched-ins-901": {
+      "doneOn": "2026-12-08",
+      "doneAt": "2026-12-08T11:00:00.000Z"
+     }
+    }
+   },
+   {
+    "fn": "officerTasksWithState",
+    "ok": true,
+    "result": [
+     {
+      "id": "res-ins-900",
+      "text": "Record the result of inspection ins-900",
+      "priority": "overdue",
+      "link": "#/officer/inspections",
+      "done": false
+     },
+     {
+      "id": "doc-doc-900",
+      "text": "Verify Extra doc for APP-2026-1284",
+      "priority": "normal",
+      "link": "#/officer/application/APP-2026-1284",
+      "done": false
+     },
+     {
+      "id": "co-usr-co-pending",
+      "text": "Verify company New Co",
+      "priority": "normal",
+      "link": "#/officer/verifications",
+      "done": false
+     },
+     {
+      "id": "claim-ves-001",
+      "text": "Decide the ownership claim on MV Ocean Star",
+      "priority": "normal",
+      "link": "#/officer/vessel/ves-001",
+      "done": false
+     },
+     {
+      "id": "review-APP-2026-1284",
+      "text": "Review APP-2026-1284",
+      "priority": "overdue",
+      "link": "#/officer/application/APP-2026-1284",
+      "done": true
+     },
+     {
+      "id": "sched-ins-901",
+      "text": "Schedule inspection ins-901",
+      "priority": "normal",
+      "link": "#/officer/inspections",
+      "done": true
+     }
+    ]
+   },
+   {
+    "fn": "officerTasksWithState",
+    "ok": true,
+    "result": [
+     {
+      "id": "review-APP-2026-1284",
+      "text": "Review APP-2026-1284",
+      "priority": "overdue",
+      "link": "#/officer/application/APP-2026-1284",
+      "done": false
+     },
+     {
+      "id": "res-ins-900",
+      "text": "Record the result of inspection ins-900",
+      "priority": "overdue",
+      "link": "#/officer/inspections",
+      "done": false
+     },
+     {
+      "id": "doc-doc-900",
+      "text": "Verify Extra doc for APP-2026-1284",
+      "priority": "normal",
+      "link": "#/officer/application/APP-2026-1284",
+      "done": false
+     },
+     {
+      "id": "sched-ins-901",
+      "text": "Schedule inspection ins-901",
+      "priority": "normal",
+      "link": "#/officer/inspections",
+      "done": false
+     },
+     {
+      "id": "co-usr-co-pending",
+      "text": "Verify company New Co",
+      "priority": "normal",
+      "link": "#/officer/verifications",
+      "done": false
+     },
+     {
+      "id": "claim-ves-001",
+      "text": "Decide the ownership claim on MV Ocean Star",
+      "priority": "normal",
+      "link": "#/officer/vessel/ves-001",
+      "done": false
+     }
+    ]
+   },
+   {
+    "fn": "setTaskDone",
+    "ok": true,
+    "result": {
+     "review-APP-2026-1284": {
+      "doneOn": "2026-12-08",
+      "doneAt": "2026-12-08T10:00:00.000Z"
+     }
+    }
+   }
+  ],
+  "state": {
+   "version": 3,
+   "activeRole": "public",
+   "language": "en",
+   "users": [
+    {
+     "id": "usr-owner",
+     "name": "Ahmed Al-Farsi",
+     "role": "owner",
+     "ownerId": "own-001",
+     "email": "ahmed@example.test"
+    },
+    {
+     "id": "usr-company",
+     "name": "Maha Al-Harthy",
+     "role": "company",
+     "organizationId": "org-001",
+     "email": "maha@albahri.example.test"
+    },
+    {
+     "id": "usr-officer",
+     "name": "Sarah Al-Amri",
+     "role": "officer",
+     "email": "sarah@authority.example.test"
+    },
+    {
+     "id": "usr-manager",
+     "name": "Khalid Al-Busaidi",
+     "role": "manager",
+     "email": "khalid@authority.example.test"
+    },
+    {
+     "id": "usr-admin",
+     "name": "Noor Al-Rawahi",
+     "role": "admin",
+     "email": "noor@platform.example.test"
+    },
+    {
+     "id": "usr-agent",
+     "name": "Yusuf Al-Lawati",
+     "role": "agent",
+     "email": "agent@example.test",
+     "linkedVesselIds": [
+      "ves-001"
+     ]
+    },
+    {
+     "id": "usr-professional",
+     "name": "Dr. Ali Al-Zadjali",
+     "role": "professional",
+     "email": "professional@example.test",
+     "licenceNumber": "MP-20417",
+     "licenceStatus": "Verified"
+    },
+    {
+     "id": "usr-co-pending",
+     "role": "company",
+     "name": "New Co",
+     "email": "x@newco.example.test",
+     "status": "Pending verification",
+     "organizationId": "org-002"
+    }
+   ],
+   "organizations": [
+    {
+     "id": "org-001",
+     "name": "Al Bahri Shipping LLC",
+     "legalOwnerId": "usr-company",
+     "status": "Active"
+    },
+    {
+     "id": "org-002",
+     "name": "Gulf Marine Logistics SAOC",
+     "legalOwnerId": "usr-other",
+     "status": "Active"
+    }
+   ],
+   "vessels": [
+    {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ],
+     "pendingClaim": {
+      "status": "Pending verification",
+      "claimantOwnerId": "own-002",
+      "claimantOrganizationId": null
+     }
+    },
+    {
+     "id": "ves-002",
+     "name": "MV Al Bahri",
+     "imo": "IMO 9274419",
+     "registration": "OM-18732",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Bulk Carrier",
+     "grossTonnage": 32000,
+     "status": "Active"
+    },
+    {
+     "id": "ves-003",
+     "name": "MV Duqm Trader",
+     "imo": "IMO 9156208",
+     "registration": "OM-51190",
+     "ownerId": null,
+     "organizationId": "org-002",
+     "type": "Tanker",
+     "grossTonnage": 9800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-004",
+     "name": "MV Salalah Pearl",
+     "imo": "IMO 9651215",
+     "registration": "OM-33210",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Container Vessel",
+     "grossTonnage": 15800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-005",
+     "name": "MV Muscat Wave",
+     "imo": "IMO 9472018",
+     "registration": "OM-29804",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Passenger Vessel",
+     "grossTonnage": 480,
+     "status": "Registration expiring"
+    },
+    {
+     "id": "ves-006",
+     "name": "MV Nizwa Horizon",
+     "imo": "IMO 9712247",
+     "registration": "Pending",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Fishing Vessel",
+     "grossTonnage": 120,
+     "status": "Pending registration"
+    }
+   ],
+   "applications": [
+    {
+     "id": "APP-2026-1284",
+     "serviceId": "svc-register",
+     "vesselId": "ves-001",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "status": "Under Review",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": null,
+     "managerDecision": null,
+     "requiredDocumentsVerified": false,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Additional information requested",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T11:10:00.000Z"
+      },
+      {
+       "label": "Application submitted",
+       "actor": "Ahmed Al-Farsi",
+       "at": "2026-11-28T09:30:00.000Z"
+      }
+     ]
+    },
+    {
+     "id": "REN-2026-0442",
+     "serviceId": "svc-renew",
+     "vesselId": "ves-002",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "certificateId": "cert-002",
+     "status": "Recommended",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": {
+      "decision": "approve",
+      "note": "Documents and inspection outcome verified.",
+      "officerId": "usr-officer",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     "managerDecision": null,
+     "requiredDocumentsVerified": true,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Officer recommended approval",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      {
+       "label": "Renewal submitted",
+       "actor": "Maha Al-Harthy",
+       "at": "2026-11-29T08:20:00.000Z"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "doc-001",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Tonnage Certificate",
+     "status": "Needs replacement",
+     "required": true
+    },
+    {
+     "id": "doc-002",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Proof of Ownership",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-003",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Latest Inspection Report",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-004",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Insurance Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-005",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Builder’s Certificate",
+     "status": "Verified",
+     "required": true,
+     "reviewedBy": "usr-officer"
+    },
+    {
+     "id": "doc-006",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Bill of Sale",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-900",
+     "applicationId": "APP-2026-1284",
+     "name": "Extra doc",
+     "required": true,
+     "status": "Uploaded"
+    }
+   ],
+   "invoices": [],
+   "payments": [],
+   "certificates": [
+    {
+     "id": "cert-001",
+     "number": "COR-2022-45821",
+     "vesselId": "ves-001",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2022-09-12",
+     "expiresAt": "2027-09-12"
+    },
+    {
+     "id": "cert-002",
+     "number": "SAF-2025-11290",
+     "vesselId": "ves-002",
+     "applicationId": null,
+     "type": "Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-18",
+     "expiresAt": "2026-12-18"
+    },
+    {
+     "id": "cert-003",
+     "number": "COR-2023-33210",
+     "vesselId": "ves-004",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2023-04-02",
+     "expiresAt": "2028-04-02"
+    },
+    {
+     "id": "cert-004",
+     "number": "PAS-2025-29804",
+     "vesselId": "ves-005",
+     "applicationId": null,
+     "type": "Passenger Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-30",
+     "expiresAt": "2026-12-30"
+    }
+   ],
+   "inspections": [
+    {
+     "id": "ins-001",
+     "vesselId": "ves-001",
+     "applicationId": "APP-2026-1284",
+     "status": "Conditional",
+     "scheduledAt": "2026-12-08T09:00:00.000Z",
+     "outcome": "Minor finding"
+    },
+    {
+     "id": "ins-002",
+     "vesselId": "ves-002",
+     "applicationId": "REN-2026-0442",
+     "status": "Passed",
+     "scheduledAt": "2026-11-24T10:30:00.000Z",
+     "outcome": "Passed"
+    },
+    {
+     "id": "ins-900",
+     "vesselId": "ves-001",
+     "applicationId": null,
+     "status": "Scheduled",
+     "scheduledAt": "2026-12-02T09:00:00Z"
+    },
+    {
+     "id": "ins-901",
+     "vesselId": "ves-002",
+     "applicationId": null,
+     "status": "Requested"
+    }
+   ],
+   "notifications": [
+    {
+     "id": "not-001",
+     "role": "owner",
+     "title": "Additional information required",
+     "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+     "read": false
+    },
+    {
+     "id": "not-002",
+     "role": "manager",
+     "title": "Renewal recommendation received",
+     "body": "REN-2026-0442 is ready for a financial decision.",
+     "read": false
+    }
+   ],
+   "team": [
+    {
+     "id": "team-001",
+     "organizationId": "org-001",
+     "name": "Maha Al-Harthy",
+     "access": "Legal owner",
+     "status": "Active"
+    },
+    {
+     "id": "team-002",
+     "organizationId": "org-001",
+     "name": "Yusuf Al-Lawati",
+     "access": "Fleet manager",
+     "status": "Active"
+    }
+   ],
+   "audit": [
+    {
+     "id": "aud-001",
+     "actorId": "usr-officer",
+     "action": "RECOMMEND_APPROVAL",
+     "entity": "REN-2026-0442",
+     "reason": "Documents and inspection outcome verified.",
+     "at": "2026-11-30T13:00:00.000Z"
+    }
+   ],
+   "updatedAt": "2026-12-01T09:00:00.000Z",
+   "taskState": {
+    "usr-officer": {
+     "review-APP-2026-1284": {
+      "doneOn": "2026-12-08",
+      "doneAt": "2026-12-08T10:00:00.000Z"
+     }
+    }
+   }
+  },
+  "pure": {
+   "working": [
+    [
+     "2026-12-04T00:00:00Z",
+     false
+    ],
+    [
+     "2026-12-06T00:00:00Z",
+     true
+    ],
+    [
+     "2026-12-08T00:00:00Z",
+     false
+    ]
+   ],
+   "elapsed": [
+    [
+     "2026-12-01T00:00:00Z",
+     "2026-12-07T00:00:00Z",
+     4
+    ],
+    [
+     "2026-12-01T09:00:00Z",
+     "2026-12-08T09:00:00Z",
+     4
+    ],
+    [
+     "2026-12-01T00:00:00Z",
+     "2026-12-01T00:00:00Z",
+     0
+    ]
+   ],
+   "overdue": [
+    [
+     "2026-12-01T09:00:00Z",
+     "2026-12-07T09:00:00Z",
+     true
+    ],
+    [
+     "2026-12-01T09:00:00Z",
+     "2026-12-03T09:00:00Z",
+     false
+    ]
+   ],
+   "officerPerformanceAtFixed": [
+    {
+     "officerId": "usr-officer",
+     "name": "Sarah Al-Amri",
+     "assigned": 2,
+     "completed": 1,
+     "pending": 1,
+     "overdue": 1,
+     "averageReviewDays": 1.2,
+     "documentsReviewed": 1
+    }
+   ],
+   "officerTasksAtFixed": [
+    {
+     "id": "review-APP-2026-1284",
+     "text": "Review APP-2026-1284",
+     "priority": "overdue",
+     "link": "#/officer/application/APP-2026-1284"
+    },
+    {
+     "id": "res-ins-900",
+     "text": "Record the result of inspection ins-900",
+     "priority": "overdue",
+     "link": "#/officer/inspections"
+    },
+    {
+     "id": "doc-doc-900",
+     "text": "Verify Extra doc for APP-2026-1284",
+     "priority": "normal",
+     "link": "#/officer/application/APP-2026-1284"
+    },
+    {
+     "id": "sched-ins-901",
+     "text": "Schedule inspection ins-901",
+     "priority": "normal",
+     "link": "#/officer/inspections"
+    },
+    {
+     "id": "co-usr-co-pending",
+     "text": "Verify company New Co",
+     "priority": "normal",
+     "link": "#/officer/verifications"
+    },
+    {
+     "id": "claim-ves-001",
+     "text": "Decide the ownership claim on MV Ocean Star",
+     "priority": "normal",
+     "link": "#/officer/vessel/ves-001"
+    }
+   ],
+   "managerAnalytics": {
+    "total": 2,
+    "waitingForManager": 1,
+    "approved": 0,
+    "rejected": 0,
+    "approvalRate": null,
+    "averageDaysToDecision": null,
+    "byStage": [
+     {
+      "label": "Under officer review",
+      "count": 1
+     },
+     {
+      "label": "Waiting for manager",
+      "count": 1
+     },
+     {
+      "label": "Waiting for payment",
+      "count": 0
+     },
+     {
+      "label": "Approved, not yet issued",
+      "count": 0
+     },
+     {
+      "label": "Closed",
+      "count": 0
+     }
+    ],
+    "byOfficer": [
+     {
+      "officerId": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "assigned": 2,
+      "completed": 1,
+      "pending": 1,
+      "overdue": 1,
+      "averageReviewDays": 1.2,
+      "documentsReviewed": 1
+     }
+    ]
+   },
+   "timestamps": [
+    [
+     "APP-2026-1284",
+     1795858200000,
+     null,
+     null
+    ],
+    [
+     "REN-2026-0442",
+     1795940400000,
+     1796043600000,
+     null
+    ]
+   ],
+   "reviewTargetDays": 2
+  }
+ },
+ "names": {
+  "steps": [
+   [
+    "reserveName",
+    [
+     {
+      "name": "Sea Falcon Test",
+      "alternatives": [
+       "Sea Hawk Test",
+       "Sea Eagle Test"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "sea falcon  test"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "Sea Falcon Test"
+     },
+     "$actor:company",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "MV Ocean Star"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "AB"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "Good Name",
+      "alternatives": [
+       "a1",
+       "a2",
+       "a3"
+      ]
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "Agent Name"
+     },
+     "$actor:agent",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "nameAvailability",
+    [
+     "Sea Falcon Test",
+     "$now",
+     "$actor:owner"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "nameAvailability",
+    [
+     "Sea Falcon Test",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "nameAvailability",
+    [
+     "Brand New Name",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "useReservation",
+    [
+     "Sea Falcon Test",
+     "$actor:company",
+     "ves-004",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "useReservation",
+    [
+     "Sea Falcon Test",
+     "$actor:owner",
+     "ves-new-1",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "useReservation",
+    [
+     "Sea Falcon Test",
+     "$actor:owner",
+     "ves-new-2",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "reserveName",
+    [
+     {
+      "name": "Winter Star"
+     },
+     "$actor:owner",
+     "$now"
+    ],
+    "2026-12-05T09:00:00Z"
+   ],
+   [
+    "myReservations",
+    [
+     "$actor:owner"
+    ],
+    "2026-12-08T10:00:00Z"
+   ],
+   [
+    "useReservation",
+    [
+     "Winter Star",
+     "$actor:owner",
+     "ves-x",
+     "$now"
+    ],
+    "2027-03-06T09:00:00Z"
+   ],
+   [
+    "daysLeft",
+    [
+     "RES-002",
+     "$now"
+    ],
+    "2026-12-08T10:00:00Z"
+   ],
+   [
+    "myReservations",
+    [
+     "$actor:owner"
+    ],
+    "2027-03-06T09:00:00Z"
+   ]
+  ],
+  "log": [
+   {
+    "fn": "reserveName",
+    "ok": true,
+    "result": {
+     "id": "RES-001",
+     "name": "Sea Falcon Test",
+     "alternatives": [
+      "Sea Hawk Test",
+      "Sea Eagle Test"
+     ],
+     "ownerId": "own-001",
+     "organizationId": null,
+     "createdBy": "usr-owner",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "expiresAt": "2027-03-05T09:00:00.000Z",
+     "status": "Reserved",
+     "usedOn": null,
+     "feeVersion": 1,
+     "feeSnapshot": {
+      "version": 1,
+      "currency": "EGP",
+      "status": "PLACEHOLDER — not an approved tariff",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 200
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "total": 300
+     }
+    }
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "You already hold a reservation for this name."
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "This name is reserved by another account."
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "A vessel with this name is already on the register."
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "A vessel name is between 3 and 60 characters."
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "Give at most 2 alternative names."
+   },
+   {
+    "fn": "reserveName",
+    "ok": false,
+    "error": "Only an owner or a company reserves vessel names."
+   },
+   {
+    "fn": "nameAvailability",
+    "ok": true,
+    "result": {
+     "available": false,
+     "reason": "You already hold a reservation for this name."
+    }
+   },
+   {
+    "fn": "nameAvailability",
+    "ok": true,
+    "result": {
+     "available": false,
+     "reason": "This name is reserved by another account."
+    }
+   },
+   {
+    "fn": "nameAvailability",
+    "ok": true,
+    "result": {
+     "available": true,
+     "reason": null
+    }
+   },
+   {
+    "fn": "useReservation",
+    "ok": false,
+    "error": "This name is reserved by another account."
+   },
+   {
+    "fn": "useReservation",
+    "ok": true,
+    "result": {
+     "id": "RES-001",
+     "name": "Sea Falcon Test",
+     "alternatives": [
+      "Sea Hawk Test",
+      "Sea Eagle Test"
+     ],
+     "ownerId": "own-001",
+     "organizationId": null,
+     "createdBy": "usr-owner",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "expiresAt": "2027-03-05T09:00:00.000Z",
+     "status": "Used",
+     "usedOn": "ves-new-1",
+     "feeVersion": 1,
+     "feeSnapshot": {
+      "version": 1,
+      "currency": "EGP",
+      "status": "PLACEHOLDER — not an approved tariff",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 200
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "total": 300
+     }
+    }
+   },
+   {
+    "fn": "useReservation",
+    "ok": true,
+    "result": null
+   },
+   {
+    "fn": "reserveName",
+    "ok": true,
+    "result": {
+     "id": "RES-002",
+     "name": "Winter Star",
+     "alternatives": [],
+     "ownerId": "own-001",
+     "organizationId": null,
+     "createdBy": "usr-owner",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "expiresAt": "2027-03-05T09:00:00.000Z",
+     "status": "Reserved",
+     "usedOn": null,
+     "feeVersion": 1,
+     "feeSnapshot": {
+      "version": 1,
+      "currency": "EGP",
+      "status": "PLACEHOLDER — not an approved tariff",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 200
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "total": 300
+     }
+    }
+   },
+   {
+    "fn": "myReservations",
+    "ok": true,
+    "result": [
+     {
+      "id": "RES-001",
+      "name": "Sea Falcon Test",
+      "alternatives": [
+       "Sea Hawk Test",
+       "Sea Eagle Test"
+      ],
+      "ownerId": "own-001",
+      "organizationId": null,
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2027-03-05T09:00:00.000Z",
+      "status": "Used",
+      "usedOn": "ves-new-1",
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 200
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 300
+      }
+     },
+     {
+      "id": "RES-002",
+      "name": "Winter Star",
+      "alternatives": [],
+      "ownerId": "own-001",
+      "organizationId": null,
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2027-03-05T09:00:00.000Z",
+      "status": "Reserved",
+      "usedOn": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 200
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 300
+      }
+     }
+    ]
+   },
+   {
+    "fn": "useReservation",
+    "ok": false,
+    "error": "This name reservation has expired. Reserve the name again."
+   },
+   {
+    "fn": "daysLeft",
+    "ok": true,
+    "result": 87
+   },
+   {
+    "fn": "myReservations",
+    "ok": true,
+    "result": [
+     {
+      "id": "RES-001",
+      "name": "Sea Falcon Test",
+      "alternatives": [
+       "Sea Hawk Test",
+       "Sea Eagle Test"
+      ],
+      "ownerId": "own-001",
+      "organizationId": null,
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2027-03-05T09:00:00.000Z",
+      "status": "Used",
+      "usedOn": "ves-new-1",
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 200
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 300
+      }
+     },
+     {
+      "id": "RES-002",
+      "name": "Winter Star",
+      "alternatives": [],
+      "ownerId": "own-001",
+      "organizationId": null,
+      "createdBy": "usr-owner",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "expiresAt": "2027-03-05T09:00:00.000Z",
+      "status": "Expired",
+      "usedOn": null,
+      "feeVersion": 1,
+      "feeSnapshot": {
+       "version": 1,
+       "currency": "EGP",
+       "status": "PLACEHOLDER — not an approved tariff",
+       "items": [
+        {
+         "label": "Base fee",
+         "amount": 200
+        },
+        {
+         "label": "Government charges",
+         "amount": 100
+        }
+       ],
+       "total": 300
+      }
+     }
+    ]
+   }
+  ],
+  "state": {
+   "version": 3,
+   "activeRole": "public",
+   "language": "en",
+   "users": [
+    {
+     "id": "usr-owner",
+     "name": "Ahmed Al-Farsi",
+     "role": "owner",
+     "ownerId": "own-001",
+     "email": "ahmed@example.test"
+    },
+    {
+     "id": "usr-company",
+     "name": "Maha Al-Harthy",
+     "role": "company",
+     "organizationId": "org-001",
+     "email": "maha@albahri.example.test"
+    },
+    {
+     "id": "usr-officer",
+     "name": "Sarah Al-Amri",
+     "role": "officer",
+     "email": "sarah@authority.example.test"
+    },
+    {
+     "id": "usr-manager",
+     "name": "Khalid Al-Busaidi",
+     "role": "manager",
+     "email": "khalid@authority.example.test"
+    },
+    {
+     "id": "usr-admin",
+     "name": "Noor Al-Rawahi",
+     "role": "admin",
+     "email": "noor@platform.example.test"
+    },
+    {
+     "id": "usr-agent",
+     "name": "Yusuf Al-Lawati",
+     "role": "agent",
+     "email": "agent@example.test",
+     "linkedVesselIds": [
+      "ves-001"
+     ]
+    },
+    {
+     "id": "usr-professional",
+     "name": "Dr. Ali Al-Zadjali",
+     "role": "professional",
+     "email": "professional@example.test",
+     "licenceNumber": "MP-20417",
+     "licenceStatus": "Verified"
+    }
+   ],
+   "organizations": [
+    {
+     "id": "org-001",
+     "name": "Al Bahri Shipping LLC",
+     "legalOwnerId": "usr-company",
+     "status": "Active"
+    },
+    {
+     "id": "org-002",
+     "name": "Gulf Marine Logistics SAOC",
+     "legalOwnerId": "usr-other",
+     "status": "Active"
+    }
+   ],
+   "vessels": [
+    {
+     "id": "ves-001",
+     "name": "MV Ocean Star",
+     "imo": "IMO 9384721",
+     "registration": "OM-45821",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Cargo Vessel",
+     "grossTonnage": 1200,
+     "status": "Active",
+     "agentIds": [
+      "usr-agent"
+     ]
+    },
+    {
+     "id": "ves-002",
+     "name": "MV Al Bahri",
+     "imo": "IMO 9274419",
+     "registration": "OM-18732",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Bulk Carrier",
+     "grossTonnage": 32000,
+     "status": "Active"
+    },
+    {
+     "id": "ves-003",
+     "name": "MV Duqm Trader",
+     "imo": "IMO 9156208",
+     "registration": "OM-51190",
+     "ownerId": null,
+     "organizationId": "org-002",
+     "type": "Tanker",
+     "grossTonnage": 9800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-004",
+     "name": "MV Salalah Pearl",
+     "imo": "IMO 9651215",
+     "registration": "OM-33210",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Container Vessel",
+     "grossTonnage": 15800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-005",
+     "name": "MV Muscat Wave",
+     "imo": "IMO 9472018",
+     "registration": "OM-29804",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Passenger Vessel",
+     "grossTonnage": 480,
+     "status": "Registration expiring"
+    },
+    {
+     "id": "ves-006",
+     "name": "MV Nizwa Horizon",
+     "imo": "IMO 9712247",
+     "registration": "Pending",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "type": "Fishing Vessel",
+     "grossTonnage": 120,
+     "status": "Pending registration"
+    }
+   ],
+   "applications": [
+    {
+     "id": "APP-2026-1284",
+     "serviceId": "svc-register",
+     "vesselId": "ves-001",
+     "ownerId": "own-001",
+     "organizationId": null,
+     "status": "Additional Information Required",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": null,
+     "managerDecision": null,
+     "requiredDocumentsVerified": false,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Additional information requested",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T11:10:00.000Z"
+      },
+      {
+       "label": "Application submitted",
+       "actor": "Ahmed Al-Farsi",
+       "at": "2026-11-28T09:30:00.000Z"
+      }
+     ]
+    },
+    {
+     "id": "REN-2026-0442",
+     "serviceId": "svc-renew",
+     "vesselId": "ves-002",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "certificateId": "cert-002",
+     "status": "Recommended",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": {
+      "decision": "approve",
+      "note": "Documents and inspection outcome verified.",
+      "officerId": "usr-officer",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     "managerDecision": null,
+     "requiredDocumentsVerified": true,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Officer recommended approval",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      {
+       "label": "Renewal submitted",
+       "actor": "Maha Al-Harthy",
+       "at": "2026-11-29T08:20:00.000Z"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "doc-001",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Tonnage Certificate",
+     "status": "Needs replacement",
+     "required": true
+    },
+    {
+     "id": "doc-002",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Proof of Ownership",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-003",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Latest Inspection Report",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-004",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Insurance Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-005",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Builder’s Certificate",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-006",
+     "applicationId": "APP-2026-1284",
+     "vesselId": "ves-001",
+     "name": "Bill of Sale",
+     "status": "Verified",
+     "required": true
+    }
+   ],
+   "invoices": [],
+   "payments": [],
+   "certificates": [
+    {
+     "id": "cert-001",
+     "number": "COR-2022-45821",
+     "vesselId": "ves-001",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2022-09-12",
+     "expiresAt": "2027-09-12"
+    },
+    {
+     "id": "cert-002",
+     "number": "SAF-2025-11290",
+     "vesselId": "ves-002",
+     "applicationId": null,
+     "type": "Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-18",
+     "expiresAt": "2026-12-18"
+    },
+    {
+     "id": "cert-003",
+     "number": "COR-2023-33210",
+     "vesselId": "ves-004",
+     "applicationId": null,
+     "type": "Certificate of Registry",
+     "status": "Valid",
+     "issuedAt": "2023-04-02",
+     "expiresAt": "2028-04-02"
+    },
+    {
+     "id": "cert-004",
+     "number": "PAS-2025-29804",
+     "vesselId": "ves-005",
+     "applicationId": null,
+     "type": "Passenger Safety Certificate",
+     "status": "Expiring Soon",
+     "issuedAt": "2025-12-30",
+     "expiresAt": "2026-12-30"
+    }
+   ],
+   "inspections": [
+    {
+     "id": "ins-001",
+     "vesselId": "ves-001",
+     "applicationId": "APP-2026-1284",
+     "status": "Conditional",
+     "scheduledAt": "2026-12-08T09:00:00.000Z",
+     "outcome": "Minor finding"
+    },
+    {
+     "id": "ins-002",
+     "vesselId": "ves-002",
+     "applicationId": "REN-2026-0442",
+     "status": "Passed",
+     "scheduledAt": "2026-11-24T10:30:00.000Z",
+     "outcome": "Passed"
+    }
+   ],
+   "notifications": [
+    {
+     "id": "not-001",
+     "role": "owner",
+     "title": "Additional information required",
+     "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+     "read": false
+    },
+    {
+     "id": "not-002",
+     "role": "manager",
+     "title": "Renewal recommendation received",
+     "body": "REN-2026-0442 is ready for a financial decision.",
+     "read": false
+    }
+   ],
+   "team": [
+    {
+     "id": "team-001",
+     "organizationId": "org-001",
+     "name": "Maha Al-Harthy",
+     "access": "Legal owner",
+     "status": "Active"
+    },
+    {
+     "id": "team-002",
+     "organizationId": "org-001",
+     "name": "Yusuf Al-Lawati",
+     "access": "Fleet manager",
+     "status": "Active"
+    }
+   ],
+   "audit": [
+    {
+     "id": "aud-001",
+     "actorId": "usr-officer",
+     "action": "RECOMMEND_APPROVAL",
+     "entity": "REN-2026-0442",
+     "reason": "Documents and inspection outcome verified.",
+     "at": "2026-11-30T13:00:00.000Z"
+    },
+    {
+     "id": "aud-002",
+     "actorId": "usr-owner",
+     "action": "RESERVE_VESSEL_NAME",
+     "entity": "RES-001",
+     "reason": "Sea Falcon Test",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-003",
+     "actorId": "usr-owner",
+     "action": "USE_RESERVED_NAME",
+     "entity": "RES-001",
+     "reason": "ves-new-1",
+     "at": "2026-12-05T09:00:00.000Z"
+    },
+    {
+     "id": "aud-004",
+     "actorId": "usr-owner",
+     "action": "RESERVE_VESSEL_NAME",
+     "entity": "RES-002",
+     "reason": "Winter Star",
+     "at": "2026-12-05T09:00:00.000Z"
+    }
+   ],
+   "updatedAt": "2026-12-01T09:00:00.000Z",
+   "reservations": [
+    {
+     "id": "RES-001",
+     "name": "Sea Falcon Test",
+     "alternatives": [
+      "Sea Hawk Test",
+      "Sea Eagle Test"
+     ],
+     "ownerId": "own-001",
+     "organizationId": null,
+     "createdBy": "usr-owner",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "expiresAt": "2027-03-05T09:00:00.000Z",
+     "status": "Used",
+     "usedOn": "ves-new-1",
+     "feeVersion": 1,
+     "feeSnapshot": {
+      "version": 1,
+      "currency": "EGP",
+      "status": "PLACEHOLDER — not an approved tariff",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 200
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "total": 300
+     }
+    },
+    {
+     "id": "RES-002",
+     "name": "Winter Star",
+     "alternatives": [],
+     "ownerId": "own-001",
+     "organizationId": null,
+     "createdBy": "usr-owner",
+     "createdAt": "2026-12-05T09:00:00.000Z",
+     "expiresAt": "2027-03-05T09:00:00.000Z",
+     "status": "Expired",
+     "usedOn": null,
+     "feeVersion": 1,
+     "feeSnapshot": {
+      "version": 1,
+      "currency": "EGP",
+      "status": "PLACEHOLDER — not an approved tariff",
+      "items": [
+       {
+        "label": "Base fee",
+        "amount": 200
+       },
+       {
+        "label": "Government charges",
+        "amount": 100
+       }
+      ],
+      "total": 300
+     }
+    }
+   ]
+  }
+ }
+}

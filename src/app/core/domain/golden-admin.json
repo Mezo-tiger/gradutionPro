@@ -1,0 +1,3239 @@
+{
+ "steps": {
+  "accounts": [
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Second Admin",
+      "email": "second@authority.example.test",
+      "role": "admin"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Mail User",
+      "email": "someone@gmail.com",
+      "role": "officer"
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Duplicate",
+      "email": "sarah@authority.example.test",
+      "role": "officer"
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Owner Role",
+      "email": "x@authority.example.test",
+      "role": "owner"
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "  ",
+      "email": "x@authority.example.test",
+      "role": "officer"
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Bad",
+      "email": "not-an-email",
+      "role": "officer"
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "createStaffAccount",
+    "args": [
+     {
+      "name": "Sneaky",
+      "email": "sneaky@authority.example.test",
+      "role": "officer"
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setUserActive",
+    "args": [
+     "usr-admin",
+     {
+      "active": false,
+      "reason": "Self"
+     }
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setUserActive",
+    "args": [
+     "usr-001",
+     {
+      "active": false,
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:08:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setUserActive",
+    "args": [
+     "usr-001",
+     {
+      "active": false,
+      "reason": "Left the authority"
+     }
+    ],
+    "at": "2026-12-05T09:09:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setUserActive",
+    "args": [
+     "usr-001",
+     {
+      "active": true,
+      "reason": "Returned"
+     }
+    ],
+    "at": "2026-12-05T09:10:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-officer",
+     {
+      "role": "manager",
+      "reason": "Promotion"
+     }
+    ],
+    "at": "2026-12-05T09:11:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-officer",
+     {
+      "role": "manager",
+      "reason": "Again"
+     }
+    ],
+    "at": "2026-12-05T09:12:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-officer",
+     {
+      "role": "officer",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:13:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-admin",
+     {
+      "role": "manager",
+      "reason": "Self demote"
+     }
+    ],
+    "at": "2026-12-05T09:14:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-officer",
+     {
+      "role": "yachtsman",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:15:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "changeUserRole",
+    "args": [
+     "usr-admin",
+     {
+      "role": "officer",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:16:00Z"
+   }
+  ],
+  "catalogue": [
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": 1800,
+      "effectiveFrom": "2026-12-10",
+      "reason": "New tariff"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": -5,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": "abc",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": 1900,
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-missing",
+      "fee": 1,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": 1,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceFee",
+    "args": [
+     {
+      "serviceId": "svc-register",
+      "fee": 2100,
+      "reason": "Second change"
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceStatus",
+    "args": [
+     "svc-permit",
+     {
+      "status": "Disabled",
+      "reason": "Not in scope"
+     }
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceStatus",
+    "args": [
+     "svc-register",
+     {
+      "status": "Paused",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:08:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceStatus",
+    "args": [
+     "svc-register",
+     {
+      "status": "Under Review",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:09:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setServiceStatus",
+    "args": [
+     "svc-missing",
+     {
+      "status": "Active",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:10:00Z"
+   }
+  ],
+  "settings": [
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "platformName": "  "
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "timezone": "Mars/Base"
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "sessionMinutes": 3
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "sessionMinutes": 45
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "maintenanceMode": true
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "maintenanceMode": true,
+      "reason": "Migration window"
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "updateSettings",
+    "args": [
+     {
+      "platformName": "Hacked"
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   }
+  ],
+  "rules": [
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "tonnageThresholdGT": 1000,
+      "reason": "Regulator update"
+     }
+    ],
+    "at": "2026-12-05T09:00:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "tonnageThresholdGT": 200000,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:01:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "heavyVesselTypes": [
+       "Submarine"
+      ],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:02:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "heavyVesselTypes": [],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:03:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "reviewTargetDays": 0,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:04:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "stageTargets": {
+       "madeUp": 2
+      },
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:05:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "stageTargets": {
+       "managerDecision": 40
+      },
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:06:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "holidays": [
+       "8 Dec"
+      ],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:07:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "weekend": [
+       "Funday"
+      ],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:08:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "weekend": [
+       "Friday",
+       "Saturday",
+       "Sunday",
+       "Monday"
+      ],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:09:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "holidays": [
+       "2026-12-25",
+       "2026-12-25"
+      ],
+      "reviewTargetDays": 3,
+      "reason": "Public holiday list"
+     }
+    ],
+    "at": "2026-12-05T09:10:00Z"
+   },
+   {
+    "who": "officer",
+    "fn": "updateRuleParameters",
+    "args": [
+     {
+      "reviewTargetDays": 9,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:11:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "eligibility",
+      "serviceId": "svc-amend",
+      "check": "certificate-on-record",
+      "reason": "Policy"
+     }
+    ],
+    "at": "2026-12-05T09:12:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "eligibility",
+      "serviceId": "*",
+      "check": "anything",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:13:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "eligibility",
+      "serviceId": "svc-missing",
+      "check": "vessel-active",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:14:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "document",
+      "serviceId": "*",
+      "document": "Hull survey report",
+      "condition": "gross-tonnage-at-least",
+      "value": 3000,
+      "reason": "Hull policy"
+     }
+    ],
+    "at": "2026-12-05T09:15:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "document",
+      "serviceId": "*",
+      "document": "X",
+      "condition": "gross-tonnage-at-least",
+      "value": -4,
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:16:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "document",
+      "serviceId": "*",
+      "document": "X",
+      "condition": "vessel-type-is",
+      "value": [
+       "Yacht"
+      ],
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:17:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "document",
+      "serviceId": "*",
+      "document": "X",
+      "condition": "applicant-is",
+      "value": "president",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:18:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "document",
+      "serviceId": "*",
+      "document": "",
+      "condition": "renewal",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:19:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "eligibility",
+      "serviceId": "*",
+      "check": "vessel-active",
+      "reason": ""
+     }
+    ],
+    "at": "2026-12-05T09:20:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "addConditionalRule",
+    "args": [
+     {
+      "kind": "bogus",
+      "serviceId": "*",
+      "reason": "x"
+     }
+    ],
+    "at": "2026-12-05T09:21:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setConditionalRuleEnabled",
+    "args": [
+     "document",
+     "ED-001",
+     false,
+     "Paused for review"
+    ],
+    "at": "2026-12-05T09:22:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setConditionalRuleEnabled",
+    "args": [
+     "document",
+     "ED-001",
+     false,
+     ""
+    ],
+    "at": "2026-12-05T09:23:00Z"
+   },
+   {
+    "who": "admin",
+    "fn": "setConditionalRuleEnabled",
+    "args": [
+     "eligibility",
+     "ER-999",
+     true,
+     "x"
+    ],
+    "at": "2026-12-05T09:24:00Z"
+   }
+  ]
+ },
+ "results": {
+  "accounts": {
+   "log": [
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": true,
+     "result": {
+      "id": "usr-001",
+      "name": "Second Admin",
+      "role": "admin",
+      "email": "second@authority.example.test",
+      "status": "Active",
+      "mustSetPassword": true,
+      "createdBy": "usr-admin",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "Staff accounts need a work email, not a personal one."
+    },
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "An account with this email already exists."
+    },
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "Only officer, manager or administrator accounts are created here."
+    },
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "Enter the staff member's name."
+    },
+    {
+     "who": "admin",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "Enter a valid work email address."
+    },
+    {
+     "who": "officer",
+     "fn": "createStaffAccount",
+     "ok": false,
+     "error": "The Reviewing Officer role cannot perform this action."
+    },
+    {
+     "who": "admin",
+     "fn": "setUserActive",
+     "ok": false,
+     "error": "An administrator cannot deactivate their own account."
+    },
+    {
+     "who": "admin",
+     "fn": "setUserActive",
+     "ok": false,
+     "error": "Every deactivation or reactivation needs a reason."
+    },
+    {
+     "who": "admin",
+     "fn": "setUserActive",
+     "ok": false,
+     "error": "At least 2 active administrators must remain."
+    },
+    {
+     "who": "admin",
+     "fn": "setUserActive",
+     "ok": true,
+     "result": {
+      "id": "usr-001",
+      "name": "Second Admin",
+      "role": "admin",
+      "email": "second@authority.example.test",
+      "status": "Active",
+      "mustSetPassword": true,
+      "createdBy": "usr-admin",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "changeUserRole",
+     "ok": true,
+     "result": {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "manager",
+      "email": "sarah@authority.example.test"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "changeUserRole",
+     "ok": false,
+     "error": "The user already has this role."
+    },
+    {
+     "who": "admin",
+     "fn": "changeUserRole",
+     "ok": false,
+     "error": "Every role change needs a reason."
+    },
+    {
+     "who": "admin",
+     "fn": "changeUserRole",
+     "ok": false,
+     "error": "An administrator cannot remove their own administrative role."
+    },
+    {
+     "who": "admin",
+     "fn": "changeUserRole",
+     "ok": false,
+     "error": "Choose a valid role."
+    },
+    {
+     "who": "officer",
+     "fn": "changeUserRole",
+     "ok": false,
+     "error": "The Approvals Manager role cannot perform this action."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "manager",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     },
+     {
+      "id": "usr-001",
+      "name": "Second Admin",
+      "role": "admin",
+      "email": "second@authority.example.test",
+      "status": "Active",
+      "mustSetPassword": true,
+      "createdBy": "usr-admin",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-admin",
+      "action": "CREATE_STAFF_ACCOUNT",
+      "entity": "usr-001",
+      "reason": "admin: second@authority.example.test",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-admin",
+      "action": "REACTIVATE_USER",
+      "entity": "usr-001",
+      "reason": "Returned",
+      "at": "2026-12-05T09:10:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-admin",
+      "action": "CHANGE_ROLE",
+      "entity": "usr-officer",
+      "reason": "officer → manager: Promotion",
+      "at": "2026-12-05T09:11:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+   }
+  },
+  "catalogue": {
+   "log": [
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": true,
+     "result": {
+      "version": 2,
+      "serviceId": "svc-register",
+      "previousFee": 1500,
+      "fee": 1800,
+      "effectiveFrom": "2026-12-10",
+      "reason": "New tariff",
+      "createdBy": "usr-admin",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": false,
+     "error": "Enter a fee of zero or more."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": false,
+     "error": "Enter a fee of zero or more."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": false,
+     "error": "A fee change needs a reason."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": false,
+     "error": "Service not found."
+    },
+    {
+     "who": "officer",
+     "fn": "setServiceFee",
+     "ok": false,
+     "error": "The Reviewing Officer role cannot perform this action."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceFee",
+     "ok": true,
+     "result": {
+      "version": 3,
+      "serviceId": "svc-register",
+      "previousFee": 1800,
+      "fee": 2100,
+      "effectiveFrom": "2026-12-05",
+      "reason": "Second change",
+      "createdBy": "usr-admin",
+      "createdAt": "2026-12-05T09:06:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceStatus",
+     "ok": true,
+     "result": {
+      "status": "Disabled",
+      "reason": "Not in scope",
+      "changedBy": "usr-admin",
+      "changedAt": "2026-12-05T09:07:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceStatus",
+     "ok": false,
+     "error": "Choose Active, Under Review or Disabled."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceStatus",
+     "ok": false,
+     "error": "A status change needs a reason."
+    },
+    {
+     "who": "admin",
+     "fn": "setServiceStatus",
+     "ok": false,
+     "error": "Service not found."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-admin",
+      "action": "CHANGE_FEE",
+      "entity": "svc-register",
+      "reason": "1500 → 1800 EGP (version 2): New tariff",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-admin",
+      "action": "CHANGE_FEE",
+      "entity": "svc-register",
+      "reason": "1800 → 2100 EGP (version 3): Second change",
+      "at": "2026-12-05T09:06:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-admin",
+      "action": "CHANGE_SERVICE_STATUS",
+      "entity": "svc-permit",
+      "reason": "Disabled: Not in scope",
+      "at": "2026-12-05T09:07:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "configuration": {
+     "feeVersions": [
+      {
+       "version": 2,
+       "serviceId": "svc-register",
+       "previousFee": 1500,
+       "fee": 1800,
+       "effectiveFrom": "2026-12-10",
+       "reason": "New tariff",
+       "createdBy": "usr-admin",
+       "createdAt": "2026-12-05T09:00:00.000Z"
+      },
+      {
+       "version": 3,
+       "serviceId": "svc-register",
+       "previousFee": 1800,
+       "fee": 2100,
+       "effectiveFrom": "2026-12-05",
+       "reason": "Second change",
+       "createdBy": "usr-admin",
+       "createdAt": "2026-12-05T09:06:00.000Z"
+      }
+     ],
+     "serviceStatus": {
+      "svc-permit": {
+       "status": "Disabled",
+       "reason": "Not in scope",
+       "changedBy": "usr-admin",
+       "changedAt": "2026-12-05T09:07:00.000Z"
+      }
+     }
+    }
+   }
+  },
+  "settings": {
+   "log": [
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": false,
+     "error": "Enter the platform name."
+    },
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": false,
+     "error": "Choose a supported time zone."
+    },
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": false,
+     "error": "Session length must be between 5 and 120 minutes."
+    },
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": true,
+     "result": {
+      "platformName": "Maritime Digital Services",
+      "locale": "en",
+      "timezone": "Africa/Cairo",
+      "sessionMinutes": 45,
+      "maintenanceMode": false,
+      "maintenanceMessage": "The platform is under maintenance. Please try again later.",
+      "updatedAt": "2026-12-05T09:03:00.000Z"
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": false,
+     "error": "Give a reason for turning maintenance mode on or off."
+    },
+    {
+     "who": "admin",
+     "fn": "updateSettings",
+     "ok": true,
+     "result": {
+      "platformName": "Maritime Digital Services",
+      "locale": "en",
+      "timezone": "Africa/Cairo",
+      "sessionMinutes": 45,
+      "maintenanceMode": true,
+      "maintenanceMessage": "The platform is under maintenance. Please try again later.",
+      "updatedAt": "2026-12-05T09:05:00.000Z",
+      "reason": "Migration window"
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "updateSettings",
+     "ok": false,
+     "error": "The Reviewing Officer role cannot perform this action."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-admin",
+      "action": "UPDATE_SYSTEM_SETTINGS",
+      "entity": "platform",
+      "reason": "sessionMinutes",
+      "at": "2026-12-05T09:03:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-admin",
+      "action": "UPDATE_SYSTEM_SETTINGS",
+      "entity": "platform",
+      "reason": "maintenanceMode — Migration window",
+      "at": "2026-12-05T09:05:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "settings": {
+     "platformName": "Maritime Digital Services",
+     "locale": "en",
+     "timezone": "Africa/Cairo",
+     "sessionMinutes": 45,
+     "maintenanceMode": true,
+     "maintenanceMessage": "The platform is under maintenance. Please try again later.",
+     "updatedAt": "2026-12-05T09:05:00.000Z",
+     "reason": "Migration window"
+    }
+   }
+  },
+  "rules": {
+   "log": [
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": true,
+     "result": {
+      "tonnageThresholdGT": 1000,
+      "heavyVesselTypes": [
+       "Tanker",
+       "Container Vessel",
+       "Bulk Carrier"
+      ],
+      "reviewTargetDays": 2,
+      "stageTargets": {
+       "documentReview": 2,
+       "inspectionScheduling": 3,
+       "officerRecommendation": 2,
+       "managerDecision": 1
+      },
+      "extraEligibility": [],
+      "extraDocuments": []
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "The tonnage threshold must be between 0 and 100,000 GT."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Choose only known vessel types."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Choose at least one vessel type."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "The review target must be between 1 and 30 days."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Unknown stage."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Each stage target must be between 1 and 30 days."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Write each holiday as YYYY-MM-DD."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "Choose valid weekdays."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "A working week needs at least four working days."
+    },
+    {
+     "who": "admin",
+     "fn": "updateRuleParameters",
+     "ok": true,
+     "result": {
+      "tonnageThresholdGT": 1000,
+      "heavyVesselTypes": [
+       "Tanker",
+       "Container Vessel",
+       "Bulk Carrier"
+      ],
+      "reviewTargetDays": 3,
+      "stageTargets": {
+       "documentReview": 2,
+       "inspectionScheduling": 3,
+       "officerRecommendation": 2,
+       "managerDecision": 1
+      },
+      "extraEligibility": [],
+      "extraDocuments": [],
+      "holidays": [
+       "2026-12-25"
+      ]
+     }
+    },
+    {
+     "who": "officer",
+     "fn": "updateRuleParameters",
+     "ok": false,
+     "error": "The Reviewing Officer role cannot perform this action."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": true,
+     "result": {
+      "id": "ER-001",
+      "serviceId": "svc-amend",
+      "check": "certificate-on-record",
+      "label": "A certificate is on record for the vessel",
+      "nextAction": "Request a certificate first.",
+      "enabled": true
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Choose one of the fixed eligibility checks."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Choose a service or all services."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": true,
+     "result": {
+      "id": "ED-001",
+      "serviceId": "*",
+      "document": "Hull survey report",
+      "condition": "gross-tonnage-at-least",
+      "value": 3000,
+      "enabled": true
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Enter a tonnage above zero."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Choose known vessel types."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Choose a known account type."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Name the document."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Give a reason for adding the rule."
+    },
+    {
+     "who": "admin",
+     "fn": "addConditionalRule",
+     "ok": false,
+     "error": "Choose eligibility or document."
+    },
+    {
+     "who": "admin",
+     "fn": "setConditionalRuleEnabled",
+     "ok": true,
+     "result": {
+      "id": "ED-001",
+      "serviceId": "*",
+      "document": "Hull survey report",
+      "condition": "gross-tonnage-at-least",
+      "value": 3000,
+      "enabled": false
+     }
+    },
+    {
+     "who": "admin",
+     "fn": "setConditionalRuleEnabled",
+     "ok": false,
+     "error": "Give a reason for turning the rule on or off."
+    },
+    {
+     "who": "admin",
+     "fn": "setConditionalRuleEnabled",
+     "ok": false,
+     "error": "Rule not found."
+    }
+   ],
+   "state": {
+    "version": 3,
+    "activeRole": "public",
+    "language": "en",
+    "users": [
+     {
+      "id": "usr-owner",
+      "name": "Ahmed Al-Farsi",
+      "role": "owner",
+      "ownerId": "own-001",
+      "email": "ahmed@example.test"
+     },
+     {
+      "id": "usr-company",
+      "name": "Maha Al-Harthy",
+      "role": "company",
+      "organizationId": "org-001",
+      "email": "maha@albahri.example.test"
+     },
+     {
+      "id": "usr-officer",
+      "name": "Sarah Al-Amri",
+      "role": "officer",
+      "email": "sarah@authority.example.test"
+     },
+     {
+      "id": "usr-manager",
+      "name": "Khalid Al-Busaidi",
+      "role": "manager",
+      "email": "khalid@authority.example.test"
+     },
+     {
+      "id": "usr-admin",
+      "name": "Noor Al-Rawahi",
+      "role": "admin",
+      "email": "noor@platform.example.test"
+     },
+     {
+      "id": "usr-agent",
+      "name": "Yusuf Al-Lawati",
+      "role": "agent",
+      "email": "agent@example.test",
+      "linkedVesselIds": [
+       "ves-001"
+      ]
+     },
+     {
+      "id": "usr-professional",
+      "name": "Dr. Ali Al-Zadjali",
+      "role": "professional",
+      "email": "professional@example.test",
+      "licenceNumber": "MP-20417",
+      "licenceStatus": "Verified"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "org-001",
+      "name": "Al Bahri Shipping LLC",
+      "legalOwnerId": "usr-company",
+      "status": "Active"
+     },
+     {
+      "id": "org-002",
+      "name": "Gulf Marine Logistics SAOC",
+      "legalOwnerId": "usr-other",
+      "status": "Active"
+     }
+    ],
+    "vessels": [
+     {
+      "id": "ves-001",
+      "name": "MV Ocean Star",
+      "imo": "IMO 9384721",
+      "registration": "OM-45821",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Cargo Vessel",
+      "grossTonnage": 1200,
+      "status": "Active",
+      "agentIds": [
+       "usr-agent"
+      ]
+     },
+     {
+      "id": "ves-002",
+      "name": "MV Al Bahri",
+      "imo": "IMO 9274419",
+      "registration": "OM-18732",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Bulk Carrier",
+      "grossTonnage": 32000,
+      "status": "Active"
+     },
+     {
+      "id": "ves-003",
+      "name": "MV Duqm Trader",
+      "imo": "IMO 9156208",
+      "registration": "OM-51190",
+      "ownerId": null,
+      "organizationId": "org-002",
+      "type": "Tanker",
+      "grossTonnage": 9800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-004",
+      "name": "MV Salalah Pearl",
+      "imo": "IMO 9651215",
+      "registration": "OM-33210",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Container Vessel",
+      "grossTonnage": 15800,
+      "status": "Active"
+     },
+     {
+      "id": "ves-005",
+      "name": "MV Muscat Wave",
+      "imo": "IMO 9472018",
+      "registration": "OM-29804",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "type": "Passenger Vessel",
+      "grossTonnage": 480,
+      "status": "Registration expiring"
+     },
+     {
+      "id": "ves-006",
+      "name": "MV Nizwa Horizon",
+      "imo": "IMO 9712247",
+      "registration": "Pending",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "type": "Fishing Vessel",
+      "grossTonnage": 120,
+      "status": "Pending registration"
+     }
+    ],
+    "applications": [
+     {
+      "id": "APP-2026-1284",
+      "serviceId": "svc-register",
+      "vesselId": "ves-001",
+      "ownerId": "own-001",
+      "organizationId": null,
+      "status": "Additional Information Required",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": null,
+      "managerDecision": null,
+      "requiredDocumentsVerified": false,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Additional information requested",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T11:10:00.000Z"
+       },
+       {
+        "label": "Application submitted",
+        "actor": "Ahmed Al-Farsi",
+        "at": "2026-11-28T09:30:00.000Z"
+       }
+      ]
+     },
+     {
+      "id": "REN-2026-0442",
+      "serviceId": "svc-renew",
+      "vesselId": "ves-002",
+      "ownerId": null,
+      "organizationId": "org-001",
+      "certificateId": "cert-002",
+      "status": "Recommended",
+      "assignedOfficerId": "usr-officer",
+      "recommendation": {
+       "decision": "approve",
+       "note": "Documents and inspection outcome verified.",
+       "officerId": "usr-officer",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      "managerDecision": null,
+      "requiredDocumentsVerified": true,
+      "invoiceId": null,
+      "waiver": null,
+      "feeVersion": 1,
+      "timeline": [
+       {
+        "label": "Officer recommended approval",
+        "actor": "Sarah Al-Amri",
+        "at": "2026-11-30T13:00:00.000Z"
+       },
+       {
+        "label": "Renewal submitted",
+        "actor": "Maha Al-Harthy",
+        "at": "2026-11-29T08:20:00.000Z"
+       }
+      ]
+     }
+    ],
+    "documents": [
+     {
+      "id": "doc-001",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Tonnage Certificate",
+      "status": "Needs replacement",
+      "required": true
+     },
+     {
+      "id": "doc-002",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Proof of Ownership",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-003",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Latest Inspection Report",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-004",
+      "applicationId": "REN-2026-0442",
+      "vesselId": "ves-002",
+      "name": "Insurance Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-005",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Builder’s Certificate",
+      "status": "Verified",
+      "required": true
+     },
+     {
+      "id": "doc-006",
+      "applicationId": "APP-2026-1284",
+      "vesselId": "ves-001",
+      "name": "Bill of Sale",
+      "status": "Verified",
+      "required": true
+     }
+    ],
+    "invoices": [],
+    "payments": [],
+    "certificates": [
+     {
+      "id": "cert-001",
+      "number": "COR-2022-45821",
+      "vesselId": "ves-001",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2022-09-12",
+      "expiresAt": "2027-09-12"
+     },
+     {
+      "id": "cert-002",
+      "number": "SAF-2025-11290",
+      "vesselId": "ves-002",
+      "applicationId": null,
+      "type": "Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-18",
+      "expiresAt": "2026-12-18"
+     },
+     {
+      "id": "cert-003",
+      "number": "COR-2023-33210",
+      "vesselId": "ves-004",
+      "applicationId": null,
+      "type": "Certificate of Registry",
+      "status": "Valid",
+      "issuedAt": "2023-04-02",
+      "expiresAt": "2028-04-02"
+     },
+     {
+      "id": "cert-004",
+      "number": "PAS-2025-29804",
+      "vesselId": "ves-005",
+      "applicationId": null,
+      "type": "Passenger Safety Certificate",
+      "status": "Expiring Soon",
+      "issuedAt": "2025-12-30",
+      "expiresAt": "2026-12-30"
+     }
+    ],
+    "inspections": [
+     {
+      "id": "ins-001",
+      "vesselId": "ves-001",
+      "applicationId": "APP-2026-1284",
+      "status": "Conditional",
+      "scheduledAt": "2026-12-08T09:00:00.000Z",
+      "outcome": "Minor finding"
+     },
+     {
+      "id": "ins-002",
+      "vesselId": "ves-002",
+      "applicationId": "REN-2026-0442",
+      "status": "Passed",
+      "scheduledAt": "2026-11-24T10:30:00.000Z",
+      "outcome": "Passed"
+     }
+    ],
+    "notifications": [
+     {
+      "id": "not-001",
+      "role": "owner",
+      "title": "Additional information required",
+      "body": "Upload a clearer Tonnage Certificate for APP-2026-1284.",
+      "read": false
+     },
+     {
+      "id": "not-002",
+      "role": "manager",
+      "title": "Renewal recommendation received",
+      "body": "REN-2026-0442 is ready for a financial decision.",
+      "read": false
+     }
+    ],
+    "team": [
+     {
+      "id": "team-001",
+      "organizationId": "org-001",
+      "name": "Maha Al-Harthy",
+      "access": "Legal owner",
+      "status": "Active"
+     },
+     {
+      "id": "team-002",
+      "organizationId": "org-001",
+      "name": "Yusuf Al-Lawati",
+      "access": "Fleet manager",
+      "status": "Active"
+     }
+    ],
+    "audit": [
+     {
+      "id": "aud-001",
+      "actorId": "usr-officer",
+      "action": "RECOMMEND_APPROVAL",
+      "entity": "REN-2026-0442",
+      "reason": "Documents and inspection outcome verified.",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     {
+      "id": "aud-002",
+      "actorId": "usr-admin",
+      "action": "UPDATE_RULE_PARAMETERS",
+      "entity": "rules",
+      "reason": "tonnageThresholdGT — Regulator update",
+      "at": "2026-12-05T09:00:00.000Z"
+     },
+     {
+      "id": "aud-003",
+      "actorId": "usr-admin",
+      "action": "UPDATE_RULE_PARAMETERS",
+      "entity": "rules",
+      "reason": "reviewTargetDays, holidays — Public holiday list",
+      "at": "2026-12-05T09:10:00.000Z"
+     },
+     {
+      "id": "aud-004",
+      "actorId": "usr-admin",
+      "action": "ADD_ELIGIBILITY_RULE",
+      "entity": "ER-001",
+      "reason": "A certificate is on record for the vessel: Policy",
+      "at": "2026-12-05T09:12:00.000Z"
+     },
+     {
+      "id": "aud-005",
+      "actorId": "usr-admin",
+      "action": "ADD_DOCUMENT_RULE",
+      "entity": "ED-001",
+      "reason": "Hull survey report: Hull policy",
+      "at": "2026-12-05T09:15:00.000Z"
+     },
+     {
+      "id": "aud-006",
+      "actorId": "usr-admin",
+      "action": "DISABLE_RULE",
+      "entity": "ED-001",
+      "reason": "Paused for review",
+      "at": "2026-12-05T09:22:00.000Z"
+     }
+    ],
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "ruleConfig": {
+     "tonnageThresholdGT": 1000,
+     "heavyVesselTypes": [
+      "Tanker",
+      "Container Vessel",
+      "Bulk Carrier"
+     ],
+     "reviewTargetDays": 3,
+     "stageTargets": {
+      "documentReview": 2,
+      "inspectionScheduling": 3,
+      "officerRecommendation": 2,
+      "managerDecision": 1
+     },
+     "extraEligibility": [
+      {
+       "id": "ER-001",
+       "serviceId": "svc-amend",
+       "check": "certificate-on-record",
+       "label": "A certificate is on record for the vessel",
+       "nextAction": "Request a certificate first.",
+       "enabled": true
+      }
+     ],
+     "extraDocuments": [
+      {
+       "id": "ED-001",
+       "serviceId": "*",
+       "document": "Hull survey report",
+       "condition": "gross-tonnage-at-least",
+       "value": 3000,
+       "enabled": false
+      }
+     ],
+     "holidays": [
+      "2026-12-25"
+     ]
+    }
+   }
+  }
+ },
+ "views": {
+  "activeAdmins": [
+   "usr-admin",
+   "usr-001"
+  ],
+  "settings": {
+   "platformName": "Maritime Digital Services",
+   "locale": "en",
+   "timezone": "Africa/Cairo",
+   "sessionMinutes": 45,
+   "maintenanceMode": true,
+   "maintenanceMessage": "The platform is under maintenance. Please try again later.",
+   "updatedAt": "2026-12-05T09:05:00.000Z",
+   "reason": "Migration window"
+  },
+  "signInBlockedOfficer": "The platform is under maintenance. Please try again later.",
+  "signInBlockedAdmin": null,
+  "auditByAdmin": [
+   "aud-004"
+  ],
+  "auditByOfficer": "The audit log is available to administrators only.",
+  "documentRulesView": [
+   {
+    "id": "rule-tonnage-cert",
+    "document": "Tonnage certificate",
+    "rule": "Gross tonnage of 500 GT or more (threshold is a placeholder)"
+   },
+   {
+    "id": "rule-pollution-cert",
+    "document": "Pollution prevention certificate",
+    "rule": "Vessel type: Tanker, Container Vessel, Bulk Carrier"
+   },
+   {
+    "id": "rule-agent-letter",
+    "document": "Owner authorisation letter",
+    "rule": "Applicant is an authorised agent"
+   }
+  ],
+  "workflowStagesView": [
+   [
+    "Submitted",
+    "Officer (review queue)",
+    "Yes"
+   ],
+   [
+    "Under Review",
+    "Officer",
+    "Yes"
+   ],
+   [
+    "Recommended",
+    "Manager (approval queue)",
+    "Yes"
+   ],
+   [
+    "Awaiting Invoice Payment",
+    "Owner or company pays",
+    "When a fee applies"
+   ],
+   [
+    "Approved",
+    "Manager",
+    "Yes"
+   ],
+   [
+    "Certificate Issued",
+    "Manager",
+    "Yes"
+   ]
+  ],
+  "eligibilityRules": [
+   {
+    "id": "service-active",
+    "applies": "Every service",
+    "rule": "The service is Active (not Under Review or Disabled)."
+   },
+   {
+    "id": "audience",
+    "applies": "Every service",
+    "rule": "The account type is listed as allowed for the service."
+   },
+   {
+    "id": "agent-register",
+    "applies": "Register New Vessel",
+    "rule": "Authorised agents cannot register new vessels."
+   },
+   {
+    "id": "no-active-registration",
+    "applies": "Register New Vessel",
+    "rule": "The vessel does not already have an active registration."
+   },
+   {
+    "id": "company-verified",
+    "applies": "Company accounts",
+    "rule": "The company is verified by an officer."
+   },
+   {
+    "id": "authorised-representative",
+    "applies": "Services on an existing vessel",
+    "rule": "The applicant is the owner, a linked company, or a linked agent."
+   },
+   {
+    "id": "ownership-pending",
+    "applies": "Services on a vessel with a pending claim",
+    "rule": "Change requests are blocked until the claim is verified."
+   },
+   {
+    "id": "certificate-exists",
+    "applies": "Renewal",
+    "rule": "A certificate is on record for the vessel."
+   },
+   {
+    "id": "no-pending-request",
+    "applies": "Every service with a vessel",
+    "rule": "No open request exists for the same vessel and service."
+   }
+  ],
+  "timezones": [
+   "Africa/Cairo",
+   "Asia/Riyadh",
+   "Europe/Athens",
+   "UTC"
+  ],
+  "defaultSettings": {
+   "platformName": "Maritime Digital Services",
+   "locale": "en",
+   "timezone": "Africa/Cairo",
+   "sessionMinutes": 30,
+   "maintenanceMode": false,
+   "maintenanceMessage": "The platform is under maintenance. Please try again later."
+  },
+  "minActiveAdmins": 2,
+  "organizationDetail": {
+   "organization": {
+    "id": "org-001",
+    "name": "Al Bahri Shipping LLC",
+    "legalOwnerId": "usr-company",
+    "status": "Active"
+   },
+   "users": [
+    {
+     "id": "usr-company",
+     "name": "Maha Al-Harthy",
+     "role": "company",
+     "organizationId": "org-001",
+     "email": "maha@albahri.example.test"
+    }
+   ],
+   "vessels": [
+    {
+     "id": "ves-002",
+     "name": "MV Al Bahri",
+     "imo": "IMO 9274419",
+     "registration": "OM-18732",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Bulk Carrier",
+     "grossTonnage": 32000,
+     "status": "Active"
+    },
+    {
+     "id": "ves-004",
+     "name": "MV Salalah Pearl",
+     "imo": "IMO 9651215",
+     "registration": "OM-33210",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Container Vessel",
+     "grossTonnage": 15800,
+     "status": "Active"
+    },
+    {
+     "id": "ves-005",
+     "name": "MV Muscat Wave",
+     "imo": "IMO 9472018",
+     "registration": "OM-29804",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "type": "Passenger Vessel",
+     "grossTonnage": 480,
+     "status": "Registration expiring"
+    }
+   ],
+   "applications": [
+    {
+     "id": "REN-2026-0442",
+     "serviceId": "svc-renew",
+     "vesselId": "ves-002",
+     "ownerId": null,
+     "organizationId": "org-001",
+     "certificateId": "cert-002",
+     "status": "Recommended",
+     "assignedOfficerId": "usr-officer",
+     "recommendation": {
+      "decision": "approve",
+      "note": "Documents and inspection outcome verified.",
+      "officerId": "usr-officer",
+      "at": "2026-11-30T13:00:00.000Z"
+     },
+     "managerDecision": null,
+     "requiredDocumentsVerified": true,
+     "invoiceId": null,
+     "waiver": null,
+     "feeVersion": 1,
+     "timeline": [
+      {
+       "label": "Officer recommended approval",
+       "actor": "Sarah Al-Amri",
+       "at": "2026-11-30T13:00:00.000Z"
+      },
+      {
+       "label": "Renewal submitted",
+       "actor": "Maha Al-Harthy",
+       "at": "2026-11-29T08:20:00.000Z"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "doc-003",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Latest Inspection Report",
+     "status": "Verified",
+     "required": true
+    },
+    {
+     "id": "doc-004",
+     "applicationId": "REN-2026-0442",
+     "vesselId": "ves-002",
+     "name": "Insurance Certificate",
+     "status": "Verified",
+     "required": true
+    }
+   ]
+  },
+  "analytics": {
+   "totals": {
+    "users": 7,
+    "organizations": 2,
+    "vessels": 6,
+    "applications": 2,
+    "certificates": 4
+   },
+   "applicationsByStatus": {
+    "Additional Information Required": 1,
+    "Recommended": 1
+   },
+   "applicationsByService": {
+    "Register New Vessel": 1,
+    "Renew Maritime Certificate": 1
+   },
+   "decisions": {
+    "approved": 0,
+    "rejected": 0,
+    "approvalRate": null
+   },
+   "inspectionsByStatus": {
+    "Conditional": 1,
+    "Passed": 1
+   },
+   "certificatesByStatus": {
+    "Valid": 2,
+    "Expiring Soon": 2
+   },
+   "invoices": {
+    "outstanding": 0,
+    "paid": 0
+   }
+  },
+  "ruleConfigAfterRules": {
+   "tonnageThresholdGT": 1000,
+   "heavyVesselTypes": [
+    "Tanker",
+    "Container Vessel",
+    "Bulk Carrier"
+   ],
+   "reviewTargetDays": 3,
+   "stageTargets": {
+    "documentReview": 2,
+    "inspectionScheduling": 3,
+    "officerRecommendation": 2,
+    "managerDecision": 1
+   },
+   "extraEligibility": [
+    {
+     "id": "ER-001",
+     "serviceId": "svc-amend",
+     "check": "certificate-on-record",
+     "label": "A certificate is on record for the vessel",
+     "nextAction": "Request a certificate first.",
+     "enabled": true
+    }
+   ],
+   "extraDocuments": [
+    {
+     "id": "ED-001",
+     "serviceId": "*",
+     "document": "Hull survey report",
+     "condition": "gross-tonnage-at-least",
+     "value": 3000,
+     "enabled": false
+    }
+   ],
+   "holidays": [
+    "2026-12-25"
+   ]
+  },
+  "activeCatalogueAfterCatalogue": [
+   [
+    "svc-register",
+    2100,
+    "Active"
+   ],
+   [
+    "svc-name",
+    200,
+    "Active"
+   ],
+   [
+    "svc-claim",
+    0,
+    "Active"
+   ],
+   [
+    "svc-amend",
+    400,
+    "Active"
+   ],
+   [
+    "svc-transfer",
+    1200,
+    "Active"
+   ],
+   [
+    "svc-renew",
+    850,
+    "Active"
+   ],
+   [
+    "svc-certificate",
+    600,
+    "Active"
+   ],
+   [
+    "svc-replace-certificate",
+    300,
+    "Active"
+   ],
+   [
+    "svc-inspection",
+    350,
+    "Active"
+   ],
+   [
+    "svc-inspection-followup",
+    250,
+    "Active"
+   ],
+   [
+    "svc-permit",
+    950,
+    "Disabled"
+   ],
+   [
+    "svc-compliance",
+    0,
+    "Active"
+   ]
+  ]
+ }
+}

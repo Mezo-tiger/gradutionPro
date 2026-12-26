@@ -1,0 +1,113 @@
+import { Routes } from '@angular/router';
+import { SCREEN_ROUTES } from './core/routes.generated';
+import { LandingComponent } from './features/public/landing.component';
+import { ServicesCatalogueComponent } from './features/public/services-catalogue.component';
+import { ServiceDetailComponent } from './features/public/service-detail.component';
+import { PrecheckComponent } from './features/public/precheck.component';
+import { LoginComponent } from './features/auth/login.component';
+import { RegisterComponent } from './features/auth/register.component';
+import { VerifyComponent } from './features/public/verify.component';
+import { ContactComponent } from './features/public/contact.component';
+import { HelpComponent } from './features/public/help.component';
+import { StaticPageComponent } from './features/public/static-page.component';
+import { InviteComponent } from './features/public/invite.component';
+import { RoleDashboardComponent } from './features/dashboard/role-dashboard.component';
+import { VesselListComponent } from './features/lists/vessel-list.component';
+import { ApplicationListComponent } from './features/lists/application-list.component';
+import { VesselDetailComponent } from './features/lists/vessel-detail.component';
+import { ApplicationDetailComponent } from './features/lists/application-detail.component';
+import { ReviewWorkspaceComponent } from './features/lists/review-workspace.component';
+import { ApplicationPageComponent } from './features/lists/application-page.component';
+import { PaymentComponent } from './features/lists/payment.component';
+import { ServicesPageComponent } from './features/lists/services-page.component';
+import { ServiceFormComponent } from './features/lists/service-form.component';
+import { RegistrationComponent } from './features/lists/registration.component';
+import { RenewalStartComponent } from './features/lists/renewal-start.component';
+import { CertificatesComponent } from './features/lists/certificates.component';
+import { InspectionsComponent } from './features/lists/inspections.component';
+import { PaymentsListComponent } from './features/lists/payments-list.component';
+import { roleGuard } from './core/auth/role.guard';
+import type { Role } from './core/auth/role';
+
+// Screens that are ported are listed first. Everything else falls through to the generated placeholders.
+export const routes: Routes = [
+  { path: '', pathMatch: 'full', redirectTo: 'public/landing' },
+  { path: 'public/landing', component: LandingComponent },
+  { path: 'public/services', component: ServicesCatalogueComponent },
+  { path: 'public/service/:id', component: ServiceDetailComponent },
+  { path: 'public/login', component: LoginComponent },
+  { path: 'public/register', component: RegisterComponent },
+  { path: 'public/verify', component: VerifyComponent },
+  { path: 'public/verify/:number', component: VerifyComponent },
+  { path: 'public/contact', component: ContactComponent },
+  { path: 'public/help', component: HelpComponent },
+  { path: 'public/help/:topic', component: HelpComponent },
+  { path: 'public/support', component: HelpComponent },
+  { path: 'public/about', component: StaticPageComponent, data: { page: 'about' } },
+  { path: 'public/process', component: StaticPageComponent, data: { page: 'process' } },
+  { path: 'public/announcements', component: StaticPageComponent, data: { page: 'announcements' } },
+  { path: 'public/legal', component: StaticPageComponent, data: { page: 'legal' } },
+  { path: 'public/forgot-password', component: StaticPageComponent, data: { page: 'forgot-password' } },
+  { path: 'public/account-type', component: RegisterComponent },
+  { path: 'public/invite/:id', component: InviteComponent },
+  { path: 'public/precheck', component: PrecheckComponent },
+  { path: 'public/precheck/:id', component: PrecheckComponent },
+  { path: 'owner/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'professional/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['professional'] as Role[], role: 'professional' } },
+  { path: 'officer/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'manager/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager' } },
+  { path: 'admin/dashboard', component: RoleDashboardComponent, canActivate: [roleGuard], data: { roles: ['admin'] as Role[], role: 'admin' } },
+  { path: 'owner/applications', component: ApplicationListComponent, canActivate: [roleGuard], data: { path: 'applications', roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/applications', component: ApplicationListComponent, canActivate: [roleGuard], data: { path: 'applications', roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/applications', component: ApplicationListComponent, canActivate: [roleGuard], data: { path: 'applications', roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'officer/applications', component: ApplicationListComponent, canActivate: [roleGuard], data: { path: 'applications', roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'manager/applications', component: ApplicationListComponent, canActivate: [roleGuard], data: { path: 'applications', roles: ['manager'] as Role[], role: 'manager' } },
+  { path: 'officer/queue', component: ApplicationListComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer', path: 'queue' } },
+  { path: 'manager/queue', component: ApplicationListComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager', path: 'queue' } },
+  { path: 'owner/vessels', component: VesselListComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/vessels', component: VesselListComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/vessels', component: VesselListComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'officer/vessels', component: VesselListComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'admin/vessels', component: VesselListComponent, canActivate: [roleGuard], data: { roles: ['admin'] as Role[], role: 'admin' } },
+  { path: 'owner/vessel/:id', component: VesselDetailComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/vessel/:id', component: VesselDetailComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/vessel/:id', component: VesselDetailComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'officer/vessel/:id', component: VesselDetailComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'admin/vessel/:id', component: VesselDetailComponent, canActivate: [roleGuard], data: { roles: ['admin'] as Role[], role: 'admin' } },
+  { path: 'owner/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'officer/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'manager/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager' } },
+  { path: 'admin/application/:id', component: ApplicationPageComponent, canActivate: [roleGuard], data: { roles: ['admin'] as Role[], role: 'admin' } },
+  { path: 'owner/payment/:id', component: PaymentComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/payment/:id', component: PaymentComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'owner/services', component: ServicesPageComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/services', component: ServicesPageComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/services', component: ServicesPageComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'owner/service/svc-register', component: RegistrationComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/service/svc-register', component: RegistrationComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/service/svc-register', component: RegistrationComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'owner/service/svc-renew', component: RenewalStartComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/service/svc-renew', component: RenewalStartComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/service/svc-renew', component: RenewalStartComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'owner/service/:id', component: ServiceFormComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/service/:id', component: ServiceFormComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'agent/service/:id', component: ServiceFormComponent, canActivate: [roleGuard], data: { roles: ['agent'] as Role[], role: 'agent' } },
+  { path: 'owner/certificates', component: CertificatesComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/certificates', component: CertificatesComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'officer/certificates', component: CertificatesComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'manager/certificates', component: CertificatesComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager' } },
+  { path: 'owner/inspections', component: InspectionsComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner' } },
+  { path: 'company/inspections', component: InspectionsComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company' } },
+  { path: 'officer/inspections', component: InspectionsComponent, canActivate: [roleGuard], data: { roles: ['officer'] as Role[], role: 'officer' } },
+  { path: 'manager/inspections', component: InspectionsComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager' } },
+  { path: 'owner/payments', component: PaymentsListComponent, canActivate: [roleGuard], data: { roles: ['owner'] as Role[], role: 'owner', path: 'payments' } },
+  { path: 'company/payments', component: PaymentsListComponent, canActivate: [roleGuard], data: { roles: ['company'] as Role[], role: 'company', path: 'payments' } },
+  { path: 'manager/invoices', component: PaymentsListComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager', path: 'invoices' } },
+  { path: 'manager/waivers', component: PaymentsListComponent, canActivate: [roleGuard], data: { roles: ['manager'] as Role[], role: 'manager', path: 'waivers' } },
+  ...SCREEN_ROUTES,
+  { path: '**', redirectTo: 'public/landing' },
+];
